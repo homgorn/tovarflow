@@ -85,6 +85,14 @@ offer id — hex-хэш, а WB ждёт числовой nmID; в эмулято
 
 Источник: `docs/research/wordpress/MCP_ABILITIES.md`, `data/wp_payloads.json`.
 
+## 2026-11-30 — Easy MCP и наследие «Горной Выси»
+
+**MEASURED 10/10** — Easy MCP AI 2.5.2 уже активен на `mount.refertur.net`; ставить не потребовалось. В сессии 147 инструментов `wordpress.*`. Через read-only `rank-math/get-system-status` зафиксированы WP 7.1.5, WooCommerce 11.3.1, валюта USD, WoodMart Child 1.0.0 / parent 8.6.8, Rank Math 1.0.283 без Google Search Console, `blog_public=0`, opcode cache 501/501 МБ. Ни один write-ability не вызывался.
+
+Из `H:\susa ai 500\mount` прочитаны SDD-пакет, LLM wiki, KG (`ontology.md`, `triples.jsonl`), бэкапы B1/B4, CLI `mcp.mjs`/`easy-mcp.mjs` и local WoodMart skill. Исходная папка не изменена; в наш граф добавлены только агрегированные сущности и связи.
+
+Обновлены: research tracks `easy-mcp` и `woodmart`, `data/inherited_assets.json` (+4), `data/extra_graph.json`, вики (107 страниц), граф **455 узлов / 508 рёбер**. Источники: `docs/research/easy-mcp/REPORT.md`, `docs/research/woodmart/REPORT.md`.
+
 ## Что не проверено
 
 - Реальный аккаунт Ozon: нет продавцовского кабинета, все тесты на эмуляторе (INFERRED 6/10).

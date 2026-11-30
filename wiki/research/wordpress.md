@@ -7,7 +7,7 @@ tags:
 sources:
   - docs/research/wordpress/REPORT.md
 confidence: "mixed"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # WordPress Synchronisation Transport & Architecture Decision (2026)

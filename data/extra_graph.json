@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {"id": "plugin:easy-mcp-ai", "type": "plugin", "label": "Easy MCP AI 2.5.2"},
+    {"id": "server:wordpress-mcp", "type": "mcp_server", "label": "wordpress MCP (147 tools)"},
+    {"id": "server:woodmart-mcp", "type": "mcp_server", "label": "woodmart MCP (33 abilities)"},
+    {"id": "site:mount", "type": "site", "label": "mount.refertur.net"},
+    {"id": "cms:wordpress", "type": "cms", "label": "WordPress 7.1.5"},
+    {"id": "commerce:woocommerce", "type": "commerce", "label": "WooCommerce 11.3.1"},
+    {"id": "theme:woodmart-child", "type": "theme", "label": "WoodMart Child 1.0.0"},
+    {"id": "seo:rank-math", "type": "seo", "label": "Rank Math 1.0.283"},
+    {"id": "concept:catalog-mode", "type": "concept", "label": "catalog_mode=1 (no cart)"},
+    {"id": "risk:blog-public", "type": "risk", "label": "blog_public=0 may block search engines"},
+    {"id": "risk:opcache", "type": "risk", "label": "opcode cache 501/501MB full"},
+    {"id": "risk:currency", "type": "risk", "label": "site USD vs ledger RUB"},
+    {"id": "project:tovarflow", "type": "project", "label": "TovarFlow"}
+  ],
+  "edges": [
+    {"source": "site:mount", "relation": "RUNS", "target": "cms:wordpress", "confidence": "measured"},
+    {"source": "site:mount", "relation": "USES", "target": "commerce:woocommerce", "confidence": "measured"},
+    {"source": "site:mount", "relation": "USES", "target": "theme:woodmart-child", "confidence": "measured"},
+    {"source": "site:mount", "relation": "USES", "target": "seo:rank-math", "confidence": "measured"},
+    {"source": "site:mount", "relation": "ACTIVATES", "target": "plugin:easy-mcp-ai", "confidence": "measured"},
+    {"source": "server:wordpress-mcp", "relation": "IMPLEMENTS", "target": "plugin:easy-mcp-ai", "confidence": "measured"},
+    {"source": "server:woodmart-mcp", "relation": "OPERATES_ON", "target": "theme:woodmart-child", "confidence": "measured"},
+    {"source": "plugin:easy-mcp-ai", "relation": "EXPOSES", "target": "server:wordpress-mcp", "confidence": "measured"},
+    {"source": "concept:catalog-mode", "relation": "APPLIES_TO", "target": "site:mount", "confidence": "reported"},
+    {"source": "risk:blog-public", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
+    {"source": "risk:opcache", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
+    {"source": "risk:currency", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
+    {"source": "site:mount", "relation": "INHERITS_TO", "target": "project:tovarflow", "confidence": "inferred"}
+  ]
+}

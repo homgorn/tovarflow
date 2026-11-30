@@ -1,0 +1,58 @@
+{
+  "generated_at": "2026-11-30T03:00:00Z",
+  "method": "live MCP read-only abilities + local project wiki from H:/susa ai 500/mount",
+  "platforms": [
+    {
+      "name": "Easy MCP AI",
+      "role": "wordpress-mcp",
+      "version": "2.5.2",
+      "endpoint": "https://mount.refertur.net/wp-json/easy-mcp-ai/v1/mcp",
+      "tools_in_session": 147,
+      "tools_claimed": "280+",
+      "auth": "Bearer token from environment",
+      "oauth": false,
+      "confidence": "measured"
+    },
+    {
+      "name": "WordPress",
+      "role": "cms",
+      "version": "7.1.5",
+      "language": "ru-RU",
+      "url": "https://mount.refertur.net",
+      "multisite": false,
+      "confidence": "measured"
+    },
+    {
+      "name": "WooCommerce",
+      "role": "commerce",
+      "version": "11.3.1",
+      "currency": "USD",
+      "confidence": "measured"
+    },
+    {
+      "name": "WoodMart Child",
+      "role": "theme",
+      "version": "1.0.0",
+      "parent": "WoodMart 8.6.8",
+      "catalog_mode": true,
+      "confidence": "reported"
+    },
+    {
+      "name": "Rank Math SEO",
+      "role": "seo",
+      "version": "1.0.283",
+      "google_token": false,
+      "search_console": false,
+      "confidence": "measured"
+    }
+  ],
+  "risks": [
+    {"name": "blog_public", "value": 0, "confidence": "measured", "note": "may block search engines; verify before storefront launch"},
+    {"name": "opcode_cache", "value": "501MB/501MB full", "confidence": "measured"},
+    {"name": "currency_mismatch", "value": "site USD vs ledger RUB", "confidence": "measured"}
+  ],
+  "limits": [
+    "No write ability was executed.",
+    "Secrets were never copied from H:/susa ai 500/mount."
+  ]
+}

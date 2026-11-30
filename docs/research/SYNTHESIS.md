@@ -120,6 +120,10 @@ These layers were not in the first brief. Each one can kill a launch if ignored.
 | 21 | **WordPress fleet** | Many sites are a control-plane problem, not a REST problem | `specs/006`, MainWP, outbox |
 | 22 | **Admin console** | Operators need proposals/moderation/reconciliation, not only products | `specs/007`, hybrid console |
 | 23 | **AI search ranking (AEO)** | A page invisible to a crawler is not a page | `docs/architecture/04-answer-first-aeo.md`, `aeo_lint` |
+| 24 | **Easy MCP already installed** | 147 tools available; no install work needed | `docs/research/easy-mcp/REPORT.md` |
+| 25 | **WP catalog mode** | Storefront can exist without cart/checkout | `docs/research/woodmart/REPORT.md` |
+| 26 | **Search Console / GSC gap** | Rank Math has no token, demand data must come from niche-radar | `docs/research/easy-mcp/REPORT.md` |
+| 27 | **Opcode cache saturation** | 501/501MB on production WP, SLO risk for many sites | `docs/research/easy-mcp/REPORT.md` |
 
 ## 6. Numbers to keep on the wall
 

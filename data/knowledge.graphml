@@ -348,6 +348,8 @@
     <node id="track:wordpress"><data key="type">research_track</data><data key="label">WordPress Synchronisation Transport &amp; Architecture Decision (2026)</data></node>
     <node id="track:admin"><data key="type">research_track</data><data key="label">Admin Console Decision: Medusa Admin Extended vs Separate Operator Console</data></node>
     <node id="track:naming"><data key="type">research_track</data><data key="label">naming</data></node>
+    <node id="track:easy-mcp"><data key="type">research_track</data><data key="label">Easy MCP AI — live evidence, 2026-11-30</data></node>
+    <node id="track:woodmart"><data key="type">research_track</data><data key="label">Inherited project: «Горная Высь» / WoodMart</data></node>
     <node id="marketplace:ru:Ozon Seller"><data key="type">marketplace</data><data key="label">Ozon Seller</data></node>
     <node id="layer:ru"><data key="type">layer</data><data key="label">ru</data></node>
     <node id="marketplace:ru:Wildberries"><data key="type">marketplace</data><data key="label">Wildberries</data></node>
@@ -425,6 +427,7 @@
     <node id="adr:0004-atomised-knowledge"><data key="type">adr</data><data key="label">ADR 0004 — Atomised knowledge with provenance</data></node>
     <node id="adr:0005-content-rights-gate"><data key="type">adr</data><data key="label">ADR 0005 — Content rights gate before publishing</data></node>
     <node id="adr:0006-storefront-platform-medusa"><data key="type">adr</data><data key="label">ADR 0006 — Storefront platform: Medusa v2</data></node>
+    <node id="adr:0007-name-tovarflow"><data key="type">adr</data><data key="label">ADR 0007 — Project name: TovarFlow</data></node>
     <node id="asset:asset.wbchina.ozon-openapi"><data key="type">asset</data><data key="label">Ozon Seller API OpenAPI schema</data></node>
     <node id="asset:asset.wbchina.wb-specs"><data key="type">asset</data><data key="label">Wildberries 13 OpenAPI specs</data></node>
     <node id="asset:asset.wbchina.adapter-spec"><data key="type">asset</data><data key="label">Marketplace adapter specification</data></node>
@@ -439,6 +442,23 @@
     <node id="asset:asset.chinaauto.verify"><data key="type">asset</data><data key="label">Crawler-view site verification</data></node>
     <node id="asset:asset.goofish.negative"><data key="type">asset</data><data key="label">Xianyu / Goofish negative results</data></node>
     <node id="asset:asset.niche-radar.model"><data key="type">asset</data><data key="label">Demand metrics and niche model</data></node>
+    <node id="asset:asset.mount.sdd"><data key="type">asset</data><data key="label">Gornaya Vys SDD package</data></node>
+    <node id="asset:asset.mount.wiki"><data key="type">asset</data><data key="label">Versioned LLM wiki and KG</data></node>
+    <node id="asset:asset.mount.backup"><data key="type">asset</data><data key="label">B1/B4 backup with sha256 manifest</data></node>
+    <node id="asset:asset.mount.mcp-cli"><data key="type">asset</data><data key="label">MCP CLI clients</data></node>
+    <node id="plugin:easy-mcp-ai"><data key="type">plugin</data><data key="label">Easy MCP AI 2.5.2</data></node>
+    <node id="server:wordpress-mcp"><data key="type">mcp_server</data><data key="label">wordpress MCP (147 tools)</data></node>
+    <node id="server:woodmart-mcp"><data key="type">mcp_server</data><data key="label">woodmart MCP (33 abilities)</data></node>
+    <node id="site:mount"><data key="type">site</data><data key="label">mount.refertur.net</data></node>
+    <node id="cms:wordpress"><data key="type">cms</data><data key="label">WordPress 7.1.5</data></node>
+    <node id="commerce:woocommerce"><data key="type">commerce</data><data key="label">WooCommerce 11.3.1</data></node>
+    <node id="theme:woodmart-child"><data key="type">theme</data><data key="label">WoodMart Child 1.0.0</data></node>
+    <node id="seo:rank-math"><data key="type">seo</data><data key="label">Rank Math 1.0.283</data></node>
+    <node id="concept:catalog-mode"><data key="type">concept</data><data key="label">catalog_mode=1 (no cart)</data></node>
+    <node id="risk:blog-public"><data key="type">risk</data><data key="label">blog_public=0 may block search engines</data></node>
+    <node id="risk:opcache"><data key="type">risk</data><data key="label">opcode cache 501/501MB full</data></node>
+    <node id="risk:currency"><data key="type">risk</data><data key="label">site USD vs ledger RUB</data></node>
+    <node id="project:tovarflow"><data key="type">project</data><data key="label">TovarFlow</data></node>
     <edge id="e0" source="page:/howto/api" target="endpoint:GET /api/v1/me"><data key="relation">DOCUMENTS</data></edge>
     <edge id="e1" source="endpoint:GET /api/v1/me" target="concept:me"><data key="relation">OPERATES_ON</data></edge>
     <edge id="e2" source="page:/howto/api" target="endpoint:GET /api/v1/catalog"><data key="relation">DOCUMENTS</data></edge>
@@ -814,107 +834,138 @@
     <edge id="e372" source="asset.chinaauto.verify" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
     <edge id="e373" source="asset.goofish.negative" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
     <edge id="e374" source="asset.niche-radar.model" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
-    <edge id="e375" source="track:competitors" target="record:competitors:Q-Parser"><data key="relation">CONTAINS</data></edge>
-    <edge id="e376" source="track:competitors" target="record:competitors:CloudParser / Облачный парсер"><data key="relation">CONTAINS</data></edge>
-    <edge id="e377" source="track:competitors" target="record:competitors:CatalogLoader / PriceMatrix"><data key="relation">CONTAINS</data></edge>
-    <edge id="e378" source="track:competitors" target="record:competitors:ALL RIVAL"><data key="relation">CONTAINS</data></edge>
-    <edge id="e379" source="track:competitors" target="record:competitors:MarketParser"><data key="relation">CONTAINS</data></edge>
-    <edge id="e380" source="track:competitors" target="record:competitors:ParserOK"><data key="relation">CONTAINS</data></edge>
-    <edge id="e381" source="track:competitors" target="record:competitors:Apify"><data key="relation">CONTAINS</data></edge>
-    <edge id="e382" source="track:competitors" target="record:competitors:Bright Data"><data key="relation">CONTAINS</data></edge>
-    <edge id="e383" source="track:competitors" target="record:competitors:Zyte"><data key="relation">CONTAINS</data></edge>
-    <edge id="e384" source="track:competitors" target="record:competitors:Oxylabs"><data key="relation">CONTAINS</data></edge>
-    <edge id="e385" source="track:competitors" target="record:competitors:ScrapingBee"><data key="relation">CONTAINS</data></edge>
-    <edge id="e386" source="track:competitors" target="record:competitors:Octoparse"><data key="relation">CONTAINS</data></edge>
-    <edge id="e387" source="track:competitors" target="record:competitors:ParseHub"><data key="relation">CONTAINS</data></edge>
-    <edge id="e388" source="track:competitors" target="record:competitors:DataFeedWatch"><data key="relation">CONTAINS</data></edge>
-    <edge id="e389" source="track:competitors" target="record:competitors:Productsup"><data key="relation">CONTAINS</data></edge>
-    <edge id="e390" source="track:competitors" target="record:competitors:GoDataFeed"><data key="relation">CONTAINS</data></edge>
-    <edge id="e391" source="track:competitors" target="record:competitors:Lengow"><data key="relation">CONTAINS</data></edge>
-    <edge id="e392" source="track:competitors" target="record:competitors:Feedonomics"><data key="relation">CONTAINS</data></edge>
-    <edge id="e393" source="track:competitors" target="record:competitors:Channable"><data key="relation">CONTAINS</data></edge>
-    <edge id="e394" source="track:competitors" target="record:competitors:Sellbrite"><data key="relation">CONTAINS</data></edge>
-    <edge id="e395" source="track:competitors" target="record:competitors:ChannelAdvisor / Rithum"><data key="relation">CONTAINS</data></edge>
-    <edge id="e396" source="track:competitors" target="record:competitors:LitCommerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e397" source="track:competitors" target="record:competitors:Shopify Marketplace Connect (formerly Codisto)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e398" source="track:competitors" target="record:competitors:Shopify"><data key="relation">CONTAINS</data></edge>
-    <edge id="e399" source="track:competitors" target="record:competitors:WooCommerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e400" source="track:competitors" target="record:competitors:BigCommerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e401" source="track:competitors" target="record:competitors:Medusa Cloud"><data key="relation">CONTAINS</data></edge>
-    <edge id="e402" source="track:competitors" target="record:competitors:Saleor Cloud"><data key="relation">CONTAINS</data></edge>
-    <edge id="e403" source="track:competitors" target="record:competitors:Vendure"><data key="relation">CONTAINS</data></edge>
-    <edge id="e404" source="track:competitors" target="record:competitors:Bitrix24"><data key="relation">CONTAINS</data></edge>
-    <edge id="e405" source="track:competitors" target="record:competitors:InSales"><data key="relation">CONTAINS</data></edge>
-    <edge id="e406" source="track:competitors" target="record:competitors:Advantshop"><data key="relation">CONTAINS</data></edge>
-    <edge id="e407" source="track:competitors" target="record:competitors:Tilda"><data key="relation">CONTAINS</data></edge>
-    <edge id="e408" source="track:marketplaces-ru" target="record:marketplaces-ru:Ozon Seller API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e409" source="track:marketplaces-ru" target="record:marketplaces-ru:Wildberries"><data key="relation">CONTAINS</data></edge>
-    <edge id="e410" source="track:marketplaces-ru" target="record:marketplaces-ru:Yandex Market Partner API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e411" source="track:marketplaces-ru" target="record:marketplaces-ru:Megamarket (СберМегамаркет)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e412" source="track:marketplaces-ru" target="record:marketplaces-ru:Avito"><data key="relation">CONTAINS</data></edge>
-    <edge id="e413" source="track:marketplaces-ru" target="record:marketplaces-ru:Kaspi.kz"><data key="relation">CONTAINS</data></edge>
-    <edge id="e414" source="track:marketplaces-cn" target="record:marketplaces-cn:1688"><data key="relation">CONTAINS</data></edge>
-    <edge id="e415" source="track:marketplaces-cn" target="record:marketplaces-cn:Taobao/Tmall"><data key="relation">CONTAINS</data></edge>
-    <edge id="e416" source="track:marketplaces-cn" target="record:marketplaces-cn:Pinduoduo"><data key="relation">CONTAINS</data></edge>
-    <edge id="e417" source="track:marketplaces-cn" target="record:marketplaces-cn:JD.com"><data key="relation">CONTAINS</data></edge>
-    <edge id="e418" source="track:marketplaces-cn" target="record:marketplaces-cn:Douyin/TikTok China"><data key="relation">CONTAINS</data></edge>
-    <edge id="e419" source="track:marketplaces-cn" target="record:marketplaces-cn:Alibaba.com (B2B)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e420" source="track:marketplaces-cn" target="record:marketplaces-cn:AliExpress"><data key="relation">CONTAINS</data></edge>
-    <edge id="e421" source="track:marketplaces-cn" target="record:marketplaces-cn:Temu"><data key="relation">CONTAINS</data></edge>
-    <edge id="e422" source="track:marketplaces-cn" target="record:marketplaces-cn:Ozon Global"><data key="relation">CONTAINS</data></edge>
-    <edge id="e423" source="track:marketplaces-cn" target="record:marketplaces-cn:WB China (Wildberries China)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e424" source="track:marketplaces-cn" target="record:marketplaces-cn:Xianyu/Goofish"><data key="relation">CONTAINS</data></edge>
-    <edge id="e425" source="track:marketplaces-global" target="record:marketplaces-global:Amazon SP-API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e426" source="track:marketplaces-global" target="record:marketplaces-global:eBay Sell APIs"><data key="relation">CONTAINS</data></edge>
-    <edge id="e427" source="track:marketplaces-global" target="record:marketplaces-global:Etsy Open API v3"><data key="relation">CONTAINS</data></edge>
-    <edge id="e428" source="track:marketplaces-global" target="record:marketplaces-global:Walmart Marketplace"><data key="relation">CONTAINS</data></edge>
-    <edge id="e429" source="track:marketplaces-global" target="record:marketplaces-global:TikTok Shop Partner API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e430" source="track:marketplaces-global" target="record:marketplaces-global:Allegro REST API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e431" source="track:marketplaces-global" target="record:marketplaces-global:Kaufland Seller API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e432" source="track:marketplaces-global" target="record:marketplaces-global:Bol.com"><data key="relation">CONTAINS</data></edge>
-    <edge id="e433" source="track:marketplaces-global" target="record:marketplaces-global:Cdiscount (via Octopia)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e434" source="track:marketplaces-global" target="record:marketplaces-global:Zalando (zDirect)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e435" source="track:marketplaces-global" target="record:marketplaces-global:Mercado Libre"><data key="relation">CONTAINS</data></edge>
-    <edge id="e436" source="track:marketplaces-global" target="record:marketplaces-global:Shopee Open Platform"><data key="relation">CONTAINS</data></edge>
-    <edge id="e437" source="track:marketplaces-global" target="record:marketplaces-global:Lazada Open Platform"><data key="relation">CONTAINS</data></edge>
-    <edge id="e438" source="track:marketplaces-global" target="record:marketplaces-global:Rakuten RMS"><data key="relation">CONTAINS</data></edge>
-    <edge id="e439" source="track:marketplaces-global" target="record:marketplaces-global:Google Merchant Center"><data key="relation">CONTAINS</data></edge>
-    <edge id="e440" source="track:marketplaces-global" target="record:marketplaces-global:Meta Commerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e441" source="track:platforms" target="record:platforms:Medusa v2"><data key="relation">CONTAINS</data></edge>
-    <edge id="e442" source="track:platforms" target="record:platforms:Saleor"><data key="relation">CONTAINS</data></edge>
-    <edge id="e443" source="track:platforms" target="record:platforms:Vendure"><data key="relation">CONTAINS</data></edge>
-    <edge id="e444" source="track:platforms" target="record:platforms:Shopify (Plus for B2B/multi-store)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e445" source="track:platforms" target="record:platforms:WooCommerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e446" source="track:platforms" target="record:platforms:BigCommerce"><data key="relation">CONTAINS</data></edge>
-    <edge id="e447" source="track:platforms" target="record:platforms:1C-Bitrix (Bitrix CMS)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e448" source="track:platforms" target="record:platforms:InSales"><data key="relation">CONTAINS</data></edge>
-    <edge id="e449" source="track:platforms" target="record:platforms:Advantshop"><data key="relation">CONTAINS</data></edge>
-    <edge id="e450" source="track:platforms" target="record:platforms:Tilda"><data key="relation">CONTAINS</data></edge>
-    <edge id="e451" source="track:platforms" target="record:platforms:Custom Next.js + PostgreSQL"><data key="relation">CONTAINS</data></edge>
-    <edge id="e452" source="track:demand" target="record:demand:Yandex Wordstat"><data key="relation">CONTAINS</data></edge>
-    <edge id="e453" source="track:demand" target="record:demand:Bukvarix Top Keywords CSV"><data key="relation">CONTAINS</data></edge>
-    <edge id="e454" source="track:demand" target="record:demand:Bukvarix API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e455" source="track:demand" target="record:demand:Yandex Market Seller Cabinet"><data key="relation">CONTAINS</data></edge>
-    <edge id="e456" source="track:demand" target="record:demand:Ozon Seller Analytics"><data key="relation">CONTAINS</data></edge>
-    <edge id="e457" source="track:demand" target="record:demand:Wildberries Seller Cabinet"><data key="relation">CONTAINS</data></edge>
-    <edge id="e458" source="track:demand" target="record:demand:MPSTATS"><data key="relation">CONTAINS</data></edge>
-    <edge id="e459" source="track:demand" target="record:demand:Avito Demand"><data key="relation">CONTAINS</data></edge>
-    <edge id="e460" source="track:demand" target="record:demand:Google Trends (RU)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e461" source="track:demand" target="record:demand:Google Trends (Global)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e462" source="track:demand" target="record:demand:Amazon Brand Analytics / Product Opportunity Explorer"><data key="relation">CONTAINS</data></edge>
-    <edge id="e463" source="track:demand" target="record:demand:TikTok Creative Center"><data key="relation">CONTAINS</data></edge>
-    <edge id="e464" source="track:demand" target="record:demand:Pinterest Trends"><data key="relation">CONTAINS</data></edge>
-    <edge id="e465" source="track:demand" target="record:demand:Exploding Topics"><data key="relation">CONTAINS</data></edge>
-    <edge id="e466" source="track:demand" target="record:demand:Glimpse"><data key="relation">CONTAINS</data></edge>
-    <edge id="e467" source="track:demand" target="record:demand:Semrush API v4"><data key="relation">CONTAINS</data></edge>
-    <edge id="e468" source="track:demand" target="record:demand:Ahrefs API"><data key="relation">CONTAINS</data></edge>
-    <edge id="e469" source="track:demand" target="record:demand:DataForSEO"><data key="relation">CONTAINS</data></edge>
-    <edge id="e470" source="track:demand" target="record:demand:Marketplace Search Suggestions"><data key="relation">CONTAINS</data></edge>
-    <edge id="e471" source="track:demand" target="record:demand:Category Bestseller Ranks"><data key="relation">CONTAINS</data></edge>
-    <edge id="e472" source="track:demand" target="record:demand:Out-of-Stock / Нехватка Signals"><data key="relation">CONTAINS</data></edge>
-    <edge id="e473" source="track:demand" target="record:demand:Sales Rank / BSR History"><data key="relation">CONTAINS</data></edge>
-    <edge id="e474" source="track:demand" target="record:demand:Review Velocity &amp; Sentiment"><data key="relation">CONTAINS</data></edge>
-    <edge id="e475" source="track:demand" target="record:demand:Search Query Reports (Seller Cabinet)"><data key="relation">CONTAINS</data></edge>
-    <edge id="e476" source="track:demand" target="record:demand:Ad Keyword Reports (Bidder Data)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e375" source="asset.mount.sdd" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
+    <edge id="e376" source="asset.mount.wiki" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
+    <edge id="e377" source="asset.mount.backup" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
+    <edge id="e378" source="asset.mount.mcp-cli" target="project:q-parser.ru"><data key="relation">REUSED_IN</data></edge>
+    <edge id="e379" source="track:competitors" target="record:competitors:Q-Parser"><data key="relation">CONTAINS</data></edge>
+    <edge id="e380" source="track:competitors" target="record:competitors:CloudParser / Облачный парсер"><data key="relation">CONTAINS</data></edge>
+    <edge id="e381" source="track:competitors" target="record:competitors:CatalogLoader / PriceMatrix"><data key="relation">CONTAINS</data></edge>
+    <edge id="e382" source="track:competitors" target="record:competitors:ALL RIVAL"><data key="relation">CONTAINS</data></edge>
+    <edge id="e383" source="track:competitors" target="record:competitors:MarketParser"><data key="relation">CONTAINS</data></edge>
+    <edge id="e384" source="track:competitors" target="record:competitors:ParserOK"><data key="relation">CONTAINS</data></edge>
+    <edge id="e385" source="track:competitors" target="record:competitors:Apify"><data key="relation">CONTAINS</data></edge>
+    <edge id="e386" source="track:competitors" target="record:competitors:Bright Data"><data key="relation">CONTAINS</data></edge>
+    <edge id="e387" source="track:competitors" target="record:competitors:Zyte"><data key="relation">CONTAINS</data></edge>
+    <edge id="e388" source="track:competitors" target="record:competitors:Oxylabs"><data key="relation">CONTAINS</data></edge>
+    <edge id="e389" source="track:competitors" target="record:competitors:ScrapingBee"><data key="relation">CONTAINS</data></edge>
+    <edge id="e390" source="track:competitors" target="record:competitors:Octoparse"><data key="relation">CONTAINS</data></edge>
+    <edge id="e391" source="track:competitors" target="record:competitors:ParseHub"><data key="relation">CONTAINS</data></edge>
+    <edge id="e392" source="track:competitors" target="record:competitors:DataFeedWatch"><data key="relation">CONTAINS</data></edge>
+    <edge id="e393" source="track:competitors" target="record:competitors:Productsup"><data key="relation">CONTAINS</data></edge>
+    <edge id="e394" source="track:competitors" target="record:competitors:GoDataFeed"><data key="relation">CONTAINS</data></edge>
+    <edge id="e395" source="track:competitors" target="record:competitors:Lengow"><data key="relation">CONTAINS</data></edge>
+    <edge id="e396" source="track:competitors" target="record:competitors:Feedonomics"><data key="relation">CONTAINS</data></edge>
+    <edge id="e397" source="track:competitors" target="record:competitors:Channable"><data key="relation">CONTAINS</data></edge>
+    <edge id="e398" source="track:competitors" target="record:competitors:Sellbrite"><data key="relation">CONTAINS</data></edge>
+    <edge id="e399" source="track:competitors" target="record:competitors:ChannelAdvisor / Rithum"><data key="relation">CONTAINS</data></edge>
+    <edge id="e400" source="track:competitors" target="record:competitors:LitCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e401" source="track:competitors" target="record:competitors:Shopify Marketplace Connect (formerly Codisto)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e402" source="track:competitors" target="record:competitors:Shopify"><data key="relation">CONTAINS</data></edge>
+    <edge id="e403" source="track:competitors" target="record:competitors:WooCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e404" source="track:competitors" target="record:competitors:BigCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e405" source="track:competitors" target="record:competitors:Medusa Cloud"><data key="relation">CONTAINS</data></edge>
+    <edge id="e406" source="track:competitors" target="record:competitors:Saleor Cloud"><data key="relation">CONTAINS</data></edge>
+    <edge id="e407" source="track:competitors" target="record:competitors:Vendure"><data key="relation">CONTAINS</data></edge>
+    <edge id="e408" source="track:competitors" target="record:competitors:Bitrix24"><data key="relation">CONTAINS</data></edge>
+    <edge id="e409" source="track:competitors" target="record:competitors:InSales"><data key="relation">CONTAINS</data></edge>
+    <edge id="e410" source="track:competitors" target="record:competitors:Advantshop"><data key="relation">CONTAINS</data></edge>
+    <edge id="e411" source="track:competitors" target="record:competitors:Tilda"><data key="relation">CONTAINS</data></edge>
+    <edge id="e412" source="track:marketplaces-ru" target="record:marketplaces-ru:Ozon Seller API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e413" source="track:marketplaces-ru" target="record:marketplaces-ru:Wildberries"><data key="relation">CONTAINS</data></edge>
+    <edge id="e414" source="track:marketplaces-ru" target="record:marketplaces-ru:Yandex Market Partner API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e415" source="track:marketplaces-ru" target="record:marketplaces-ru:Megamarket (СберМегамаркет)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e416" source="track:marketplaces-ru" target="record:marketplaces-ru:Avito"><data key="relation">CONTAINS</data></edge>
+    <edge id="e417" source="track:marketplaces-ru" target="record:marketplaces-ru:Kaspi.kz"><data key="relation">CONTAINS</data></edge>
+    <edge id="e418" source="track:marketplaces-cn" target="record:marketplaces-cn:1688"><data key="relation">CONTAINS</data></edge>
+    <edge id="e419" source="track:marketplaces-cn" target="record:marketplaces-cn:Taobao/Tmall"><data key="relation">CONTAINS</data></edge>
+    <edge id="e420" source="track:marketplaces-cn" target="record:marketplaces-cn:Pinduoduo"><data key="relation">CONTAINS</data></edge>
+    <edge id="e421" source="track:marketplaces-cn" target="record:marketplaces-cn:JD.com"><data key="relation">CONTAINS</data></edge>
+    <edge id="e422" source="track:marketplaces-cn" target="record:marketplaces-cn:Douyin/TikTok China"><data key="relation">CONTAINS</data></edge>
+    <edge id="e423" source="track:marketplaces-cn" target="record:marketplaces-cn:Alibaba.com (B2B)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e424" source="track:marketplaces-cn" target="record:marketplaces-cn:AliExpress"><data key="relation">CONTAINS</data></edge>
+    <edge id="e425" source="track:marketplaces-cn" target="record:marketplaces-cn:Temu"><data key="relation">CONTAINS</data></edge>
+    <edge id="e426" source="track:marketplaces-cn" target="record:marketplaces-cn:Ozon Global"><data key="relation">CONTAINS</data></edge>
+    <edge id="e427" source="track:marketplaces-cn" target="record:marketplaces-cn:WB China (Wildberries China)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e428" source="track:marketplaces-cn" target="record:marketplaces-cn:Xianyu/Goofish"><data key="relation">CONTAINS</data></edge>
+    <edge id="e429" source="track:marketplaces-global" target="record:marketplaces-global:Amazon SP-API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e430" source="track:marketplaces-global" target="record:marketplaces-global:eBay Sell APIs"><data key="relation">CONTAINS</data></edge>
+    <edge id="e431" source="track:marketplaces-global" target="record:marketplaces-global:Etsy Open API v3"><data key="relation">CONTAINS</data></edge>
+    <edge id="e432" source="track:marketplaces-global" target="record:marketplaces-global:Walmart Marketplace"><data key="relation">CONTAINS</data></edge>
+    <edge id="e433" source="track:marketplaces-global" target="record:marketplaces-global:TikTok Shop Partner API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e434" source="track:marketplaces-global" target="record:marketplaces-global:Allegro REST API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e435" source="track:marketplaces-global" target="record:marketplaces-global:Kaufland Seller API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e436" source="track:marketplaces-global" target="record:marketplaces-global:Bol.com"><data key="relation">CONTAINS</data></edge>
+    <edge id="e437" source="track:marketplaces-global" target="record:marketplaces-global:Cdiscount (via Octopia)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e438" source="track:marketplaces-global" target="record:marketplaces-global:Zalando (zDirect)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e439" source="track:marketplaces-global" target="record:marketplaces-global:Mercado Libre"><data key="relation">CONTAINS</data></edge>
+    <edge id="e440" source="track:marketplaces-global" target="record:marketplaces-global:Shopee Open Platform"><data key="relation">CONTAINS</data></edge>
+    <edge id="e441" source="track:marketplaces-global" target="record:marketplaces-global:Lazada Open Platform"><data key="relation">CONTAINS</data></edge>
+    <edge id="e442" source="track:marketplaces-global" target="record:marketplaces-global:Rakuten RMS"><data key="relation">CONTAINS</data></edge>
+    <edge id="e443" source="track:marketplaces-global" target="record:marketplaces-global:Google Merchant Center"><data key="relation">CONTAINS</data></edge>
+    <edge id="e444" source="track:marketplaces-global" target="record:marketplaces-global:Meta Commerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e445" source="track:platforms" target="record:platforms:Medusa v2"><data key="relation">CONTAINS</data></edge>
+    <edge id="e446" source="track:platforms" target="record:platforms:Saleor"><data key="relation">CONTAINS</data></edge>
+    <edge id="e447" source="track:platforms" target="record:platforms:Vendure"><data key="relation">CONTAINS</data></edge>
+    <edge id="e448" source="track:platforms" target="record:platforms:Shopify (Plus for B2B/multi-store)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e449" source="track:platforms" target="record:platforms:WooCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e450" source="track:platforms" target="record:platforms:BigCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e451" source="track:platforms" target="record:platforms:1C-Bitrix (Bitrix CMS)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e452" source="track:platforms" target="record:platforms:InSales"><data key="relation">CONTAINS</data></edge>
+    <edge id="e453" source="track:platforms" target="record:platforms:Advantshop"><data key="relation">CONTAINS</data></edge>
+    <edge id="e454" source="track:platforms" target="record:platforms:Tilda"><data key="relation">CONTAINS</data></edge>
+    <edge id="e455" source="track:platforms" target="record:platforms:Custom Next.js + PostgreSQL"><data key="relation">CONTAINS</data></edge>
+    <edge id="e456" source="track:demand" target="record:demand:Yandex Wordstat"><data key="relation">CONTAINS</data></edge>
+    <edge id="e457" source="track:demand" target="record:demand:Bukvarix Top Keywords CSV"><data key="relation">CONTAINS</data></edge>
+    <edge id="e458" source="track:demand" target="record:demand:Bukvarix API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e459" source="track:demand" target="record:demand:Yandex Market Seller Cabinet"><data key="relation">CONTAINS</data></edge>
+    <edge id="e460" source="track:demand" target="record:demand:Ozon Seller Analytics"><data key="relation">CONTAINS</data></edge>
+    <edge id="e461" source="track:demand" target="record:demand:Wildberries Seller Cabinet"><data key="relation">CONTAINS</data></edge>
+    <edge id="e462" source="track:demand" target="record:demand:MPSTATS"><data key="relation">CONTAINS</data></edge>
+    <edge id="e463" source="track:demand" target="record:demand:Avito Demand"><data key="relation">CONTAINS</data></edge>
+    <edge id="e464" source="track:demand" target="record:demand:Google Trends (RU)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e465" source="track:demand" target="record:demand:Google Trends (Global)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e466" source="track:demand" target="record:demand:Amazon Brand Analytics / Product Opportunity Explorer"><data key="relation">CONTAINS</data></edge>
+    <edge id="e467" source="track:demand" target="record:demand:TikTok Creative Center"><data key="relation">CONTAINS</data></edge>
+    <edge id="e468" source="track:demand" target="record:demand:Pinterest Trends"><data key="relation">CONTAINS</data></edge>
+    <edge id="e469" source="track:demand" target="record:demand:Exploding Topics"><data key="relation">CONTAINS</data></edge>
+    <edge id="e470" source="track:demand" target="record:demand:Glimpse"><data key="relation">CONTAINS</data></edge>
+    <edge id="e471" source="track:demand" target="record:demand:Semrush API v4"><data key="relation">CONTAINS</data></edge>
+    <edge id="e472" source="track:demand" target="record:demand:Ahrefs API"><data key="relation">CONTAINS</data></edge>
+    <edge id="e473" source="track:demand" target="record:demand:DataForSEO"><data key="relation">CONTAINS</data></edge>
+    <edge id="e474" source="track:demand" target="record:demand:Marketplace Search Suggestions"><data key="relation">CONTAINS</data></edge>
+    <edge id="e475" source="track:demand" target="record:demand:Category Bestseller Ranks"><data key="relation">CONTAINS</data></edge>
+    <edge id="e476" source="track:demand" target="record:demand:Out-of-Stock / Нехватка Signals"><data key="relation">CONTAINS</data></edge>
+    <edge id="e477" source="track:demand" target="record:demand:Sales Rank / BSR History"><data key="relation">CONTAINS</data></edge>
+    <edge id="e478" source="track:demand" target="record:demand:Review Velocity &amp; Sentiment"><data key="relation">CONTAINS</data></edge>
+    <edge id="e479" source="track:demand" target="record:demand:Search Query Reports (Seller Cabinet)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e480" source="track:demand" target="record:demand:Ad Keyword Reports (Bidder Data)"><data key="relation">CONTAINS</data></edge>
+    <edge id="e481" source="track:easy-mcp" target="record:easy-mcp:Easy MCP AI"><data key="relation">CONTAINS</data></edge>
+    <edge id="e482" source="track:easy-mcp" target="record:easy-mcp:WordPress"><data key="relation">CONTAINS</data></edge>
+    <edge id="e483" source="track:easy-mcp" target="record:easy-mcp:WooCommerce"><data key="relation">CONTAINS</data></edge>
+    <edge id="e484" source="track:easy-mcp" target="record:easy-mcp:WoodMart Child"><data key="relation">CONTAINS</data></edge>
+    <edge id="e485" source="track:easy-mcp" target="record:easy-mcp:Rank Math SEO"><data key="relation">CONTAINS</data></edge>
+    <edge id="e486" source="track:woodmart" target="record:woodmart:SDD package"><data key="relation">CONTAINS</data></edge>
+    <edge id="e487" source="track:woodmart" target="record:woodmart:LLM wiki"><data key="relation">CONTAINS</data></edge>
+    <edge id="e488" source="track:woodmart" target="record:woodmart:Knowledge graph"><data key="relation">CONTAINS</data></edge>
+    <edge id="e489" source="track:woodmart" target="record:woodmart:B1 backup"><data key="relation">CONTAINS</data></edge>
+    <edge id="e490" source="track:woodmart" target="record:woodmart:B4 backup"><data key="relation">CONTAINS</data></edge>
+    <edge id="e491" source="track:woodmart" target="record:woodmart:MCP CLI tools"><data key="relation">CONTAINS</data></edge>
+    <edge id="e492" source="track:woodmart" target="record:woodmart:WoodMart skill"><data key="relation">CONTAINS</data></edge>
+    <edge id="e493" source="track:woodmart" target="record:woodmart:Catalog mode"><data key="relation">CONTAINS</data></edge>
+    <edge id="e494" source="track:woodmart" target="record:woodmart:Open blockers"><data key="relation">CONTAINS</data></edge>
+    <edge id="e495" source="site:mount" target="cms:wordpress"><data key="relation">RUNS</data></edge>
+    <edge id="e496" source="site:mount" target="commerce:woocommerce"><data key="relation">USES</data></edge>
+    <edge id="e497" source="site:mount" target="theme:woodmart-child"><data key="relation">USES</data></edge>
+    <edge id="e498" source="site:mount" target="seo:rank-math"><data key="relation">USES</data></edge>
+    <edge id="e499" source="site:mount" target="plugin:easy-mcp-ai"><data key="relation">ACTIVATES</data></edge>
+    <edge id="e500" source="server:wordpress-mcp" target="plugin:easy-mcp-ai"><data key="relation">IMPLEMENTS</data></edge>
+    <edge id="e501" source="server:woodmart-mcp" target="theme:woodmart-child"><data key="relation">OPERATES_ON</data></edge>
+    <edge id="e502" source="plugin:easy-mcp-ai" target="server:wordpress-mcp"><data key="relation">EXPOSES</data></edge>
+    <edge id="e503" source="concept:catalog-mode" target="site:mount"><data key="relation">APPLIES_TO</data></edge>
+    <edge id="e504" source="risk:blog-public" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e505" source="risk:opcache" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e506" source="risk:currency" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e507" source="site:mount" target="project:tovarflow"><data key="relation">INHERITS_TO</data></edge>
   </graph>
 </graphml>

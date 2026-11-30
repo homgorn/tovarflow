@@ -7,7 +7,7 @@ tags:
 sources:
   - docs/research/admin/REPORT.md
 confidence: "mixed"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Admin Console Decision: Medusa Admin Extended vs Separate Operator Console

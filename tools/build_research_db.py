@@ -33,6 +33,8 @@ TRACK_DIRS = [
     ("wordpress", "wordpress", "global"),
     ("admin", "admin", "general"),
     ("naming", "naming", "general"),
+    ("easy-mcp", "easy-mcp", "global"),
+    ("woodmart", "woodmart", "global"),
 ]
 
 SCHEMA = """

@@ -2055,6 +2055,16 @@
       "label": "naming"
     },
     {
+      "id": "track:easy-mcp",
+      "type": "research_track",
+      "label": "Easy MCP AI — live evidence, 2026-11-30"
+    },
+    {
+      "id": "track:woodmart",
+      "type": "research_track",
+      "label": "Inherited project: «Горная Высь» / WoodMart"
+    },
+    {
       "id": "marketplace:ru:Ozon Seller",
       "type": "marketplace",
       "label": "Ozon Seller"
@@ -2440,6 +2450,11 @@
       "label": "ADR 0006 — Storefront platform: Medusa v2"
     },
     {
+      "id": "adr:0007-name-tovarflow",
+      "type": "adr",
+      "label": "ADR 0007 — Project name: TovarFlow"
+    },
+    {
       "id": "asset:asset.wbchina.ozon-openapi",
       "type": "asset",
       "label": "Ozon Seller API OpenAPI schema"
@@ -2508,6 +2523,91 @@
       "id": "asset:asset.niche-radar.model",
       "type": "asset",
       "label": "Demand metrics and niche model"
+    },
+    {
+      "id": "asset:asset.mount.sdd",
+      "type": "asset",
+      "label": "Gornaya Vys SDD package"
+    },
+    {
+      "id": "asset:asset.mount.wiki",
+      "type": "asset",
+      "label": "Versioned LLM wiki and KG"
+    },
+    {
+      "id": "asset:asset.mount.backup",
+      "type": "asset",
+      "label": "B1/B4 backup with sha256 manifest"
+    },
+    {
+      "id": "asset:asset.mount.mcp-cli",
+      "type": "asset",
+      "label": "MCP CLI clients"
+    },
+    {
+      "id": "plugin:easy-mcp-ai",
+      "type": "plugin",
+      "label": "Easy MCP AI 2.5.2"
+    },
+    {
+      "id": "server:wordpress-mcp",
+      "type": "mcp_server",
+      "label": "wordpress MCP (147 tools)"
+    },
+    {
+      "id": "server:woodmart-mcp",
+      "type": "mcp_server",
+      "label": "woodmart MCP (33 abilities)"
+    },
+    {
+      "id": "site:mount",
+      "type": "site",
+      "label": "mount.refertur.net"
+    },
+    {
+      "id": "cms:wordpress",
+      "type": "cms",
+      "label": "WordPress 7.1.5"
+    },
+    {
+      "id": "commerce:woocommerce",
+      "type": "commerce",
+      "label": "WooCommerce 11.3.1"
+    },
+    {
+      "id": "theme:woodmart-child",
+      "type": "theme",
+      "label": "WoodMart Child 1.0.0"
+    },
+    {
+      "id": "seo:rank-math",
+      "type": "seo",
+      "label": "Rank Math 1.0.283"
+    },
+    {
+      "id": "concept:catalog-mode",
+      "type": "concept",
+      "label": "catalog_mode=1 (no cart)"
+    },
+    {
+      "id": "risk:blog-public",
+      "type": "risk",
+      "label": "blog_public=0 may block search engines"
+    },
+    {
+      "id": "risk:opcache",
+      "type": "risk",
+      "label": "opcode cache 501/501MB full"
+    },
+    {
+      "id": "risk:currency",
+      "type": "risk",
+      "label": "site USD vs ledger RUB"
+    },
+    {
+      "id": "project:tovarflow",
+      "type": "project",
+      "label": "TovarFlow"
     }
   ],
   "edges": [
@@ -4987,6 +5087,30 @@
       "confidence": "measured"
     },
     {
+      "source": "asset.mount.sdd",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.wiki",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.backup",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.mcp-cli",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
       "source": "track:competitors",
       "relation": "CONTAINS",
       "target": "record:competitors:Q-Parser",
@@ -5597,6 +5721,168 @@
       "relation": "CONTAINS",
       "target": "record:demand:Ad Keyword Reports (Bidder Data)",
       "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Easy MCP AI",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WordPress",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WooCommerce",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WoodMart Child",
+      "confidence": "reported"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Rank Math SEO",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:SDD package",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:LLM wiki",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Knowledge graph",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:B1 backup",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:B4 backup",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:MCP CLI tools",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:WoodMart skill",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Catalog mode",
+      "confidence": "reported"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Open blockers",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "RUNS",
+      "target": "cms:wordpress",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "USES",
+      "target": "commerce:woocommerce",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "USES",
+      "target": "theme:woodmart-child",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "USES",
+      "target": "seo:rank-math",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "ACTIVATES",
+      "target": "plugin:easy-mcp-ai",
+      "confidence": "measured"
+    },
+    {
+      "source": "server:wordpress-mcp",
+      "relation": "IMPLEMENTS",
+      "target": "plugin:easy-mcp-ai",
+      "confidence": "measured"
+    },
+    {
+      "source": "server:woodmart-mcp",
+      "relation": "OPERATES_ON",
+      "target": "theme:woodmart-child",
+      "confidence": "measured"
+    },
+    {
+      "source": "plugin:easy-mcp-ai",
+      "relation": "EXPOSES",
+      "target": "server:wordpress-mcp",
+      "confidence": "measured"
+    },
+    {
+      "source": "concept:catalog-mode",
+      "relation": "APPLIES_TO",
+      "target": "site:mount",
+      "confidence": "reported"
+    },
+    {
+      "source": "risk:blog-public",
+      "relation": "AFFECTS",
+      "target": "site:mount",
+      "confidence": "measured"
+    },
+    {
+      "source": "risk:opcache",
+      "relation": "AFFECTS",
+      "target": "site:mount",
+      "confidence": "measured"
+    },
+    {
+      "source": "risk:currency",
+      "relation": "AFFECTS",
+      "target": "site:mount",
+      "confidence": "measured"
+    },
+    {
+      "source": "site:mount",
+      "relation": "INHERITS_TO",
+      "target": "project:tovarflow",
+      "confidence": "inferred"
     }
   ]
 }

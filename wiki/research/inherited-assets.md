@@ -8,7 +8,7 @@ tags:
 sources:
   - (none)
 confidence: "measured"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Inherited assets
@@ -38,6 +38,7 @@ Existing projects on this machine that we reuse instead of rebuilding.
 | Asset | Path | License | Reuse | Notes |
 |---|---|---|---|---|
 | Atomised knowledge contract | `C:/susa ai/china auto/wiki/SCHEMA.md` | check repository LICENSE | adopt | concept/source/finding/question, confidence, status, resolves_when. |
+| Versioned LLM wiki and KG | `H:/susa ai 500/mount/docs/llm-wiki/` | client project | pattern only | index.md, ontology.md, triples.jsonl, knowledge.db; do not copy client data. |
 
 ## marketplace-spec
 
@@ -46,11 +47,23 @@ Existing projects on this machine that we reuse instead of rebuilding.
 | Ozon Seller API OpenAPI schema | `H:/susa ai 500/wb china/ozon-seller-api-openapi.json` | vendor terms; keep local | read-only reference | 4.25 MB, 482 paths. Do not commit; fetch with a script. |
 | Wildberries 13 OpenAPI specs | `H:/susa ai 500/wb china/wb-api-specs/` | vendor terms; keep local | read-only reference | general, products, orders FBS/DBW/DBS, pickup, FBW, promotion, communications, tariffs, analytics, reports, finances. |
 
+## ops
+
+| Asset | Path | License | Reuse | Notes |
+|---|---|---|---|---|
+| B1/B4 backup with sha256 manifest | `H:/susa ai 500/mount/backup/` | client project | adopt manifest pattern | REST content export plus WoodMart settings export; B2/B3 blocked by SSH. |
+
 ## policy
 
 | Asset | Path | License | Reuse | Notes |
 |---|---|---|---|---|
 | Open-source stack and license traps | `H:/susa ai 500/wb china/docs/competitive/OPENSOURCE_STACK.md` | proprietary, owner's project | adopt | MIT repricer, MCP catalogs, GPL/AGPL traps, Temporal/Redis choices. |
+
+## process
+
+| Asset | Path | License | Reuse | Notes |
+|---|---|---|---|---|
+| Gornaya Vys SDD package | `H:/susa ai 500/mount/docs/sdd` | client project | adapt structure only | Constitution, specs, gates G0-G7, backlog and roadmap. |
 
 ## research
 
@@ -72,6 +85,12 @@ Existing projects on this machine that we reuse instead of rebuilding.
 | Asset | Path | License | Reuse | Notes |
 |---|---|---|---|---|
 | Static-first storefront with .md twins and llms.txt | `C:/susa ai/alibaba ali temu/apps/web/` | check repository LICENSE | adopt | server-rendered HTML, L7 guard, sitemap, llms.txt. |
+
+## tooling
+
+| Asset | Path | License | Reuse | Notes |
+|---|---|---|---|---|
+| MCP CLI clients | `H:/susa ai 500/mount/tools/mcp.mjs + tools/easy-mcp.mjs` | client project | pattern only | list/call wrappers for MCP Adapter and Easy MCP AI. |
 
 ## verification
 

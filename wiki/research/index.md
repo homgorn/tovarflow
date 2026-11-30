@@ -7,12 +7,12 @@ tags:
 sources:
   - (none)
 confidence: "measured"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Research knowledge base
 
-**Tracks complete:** 8/10 · **Records:** 102 · **Marketplaces mapped:** 68 · **Inherited assets:** 14
+**Tracks complete:** 10/12 · **Records:** 116 · **Marketplaces mapped:** 68 · **Inherited assets:** 18
 
 Each track keeps a narrative `REPORT.md`, machine-readable `data.json` and a source/date on
 every fact. The SQLite file `data/research.sqlite` holds the same records plus FTS5.
@@ -31,6 +31,8 @@ every fact. The SQLite file `data/research.sqlite` holds the same records plus F
 | [[research/wordpress\|WordPress Synchronisation Transport & Architecture Decision (2026)]] | complete | 0 | [REPORT](../../docs/research/wordpress/REPORT.md) | [data.json](../../docs/research/wordpress/data.json) |
 | [[research/admin\|Admin Console Decision: Medusa Admin Extended vs Separate Operator Console]] | complete | 0 | [REPORT](../../docs/research/admin/REPORT.md) | [data.json](../../docs/research/admin/data.json) |
 | [[research/naming\|naming]] | pending | 0 | — | — |
+| [[research/easy-mcp\|Easy MCP AI — live evidence, 2026-11-30]] | complete | 5 | [REPORT](../../docs/research/easy-mcp/REPORT.md) | [data.json](../../docs/research/easy-mcp/data.json) |
+| [[research/woodmart\|Inherited project: «Горная Высь» / WoodMart]] | complete | 9 | [REPORT](../../docs/research/woodmart/REPORT.md) | [data.json](../../docs/research/woodmart/data.json) |
 
 ## Marketplaces
 

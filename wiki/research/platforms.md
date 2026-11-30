@@ -7,7 +7,7 @@ tags:
 sources:
   - docs/research/platforms/REPORT.md
 confidence: "mixed"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Q-Parser Storefront Platform Research Report

@@ -147,8 +147,11 @@ platforms, demand, WordPress, admin, inherited assets), synthesis, inherited-ass
 Answer-First/AEO contract and lint; Q-Parser client, mock API emulator and first vertical slice
 (100 goods ingested, canonical replay verified).
 
-Next: WB adapter at L2 using the 13 local specs; Medusa v2 + Next.js storefront MVP with AEO
-templates; Google Merchant feed; WordPress sync v1; real seller accounts for connector certification.
+Easy MCP AI 2.5.2 is already installed on the related WP site (147 tools in session); WoodMart MCP is
+available with 33 abilities. Reports are in `docs/research/easy-mcp/` and `docs/research/woodmart/`.
+
+Next: Medusa v2 + Next.js storefront MVP with AEO templates; WordPress REST sync with outbox;
+Google Merchant feed; real seller accounts for connector certification.
 
 Developer worklog for the client lives in `docs/WORKLOG.md` and is updated each chunk with evidence,
 sources and confidence.

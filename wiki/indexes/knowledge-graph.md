@@ -6,12 +6,12 @@ tags:
   - index
 sources: []
 confidence: "measured"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Knowledge graph
 
-**Nodes:** 435 · **Edges:** 477 · Generated: 2026-11-27
+**Nodes:** 455 · **Edges:** 508 · Generated: 2026-11-30
 
 Merged from the Q-Parser corpus graph and the research graph. JSON and GraphML are in `data/`.
 
@@ -23,32 +23,49 @@ Merged from the Q-Parser corpus graph and the research graph. JSON and GraphML a
 | `format` | 72 |
 | `platform` | 71 |
 | `marketplace` | 68 |
-| `concept` | 18 |
+| `concept` | 19 |
+| `asset` | 18 |
 | `endpoint` | 16 |
 | `claim` | 15 |
-| `asset` | 14 |
-| `research_track` | 10 |
+| `research_track` | 12 |
 | `limit` | 7 |
-| `adr` | 6 |
+| `adr` | 7 |
 | `plan` | 4 |
 | `entity` | 3 |
 | `layer` | 3 |
+| `risk` | 3 |
+| `mcp_server` | 2 |
+| `plugin` | 1 |
+| `site` | 1 |
+| `cms` | 1 |
+| `commerce` | 1 |
+| `theme` | 1 |
+| `seo` | 1 |
+| `project` | 1 |
 
 ## Edge types
 
 | Relation | Count |
 |---|---|
-| `CONTAINS` | 102 |
+| `CONTAINS` | 116 |
 | `DOCUMENTS` | 92 |
 | `EXPORTS_TO` | 72 |
 | `IN_CATEGORY` | 72 |
 | `IN_LAYER` | 68 |
-| `OPERATES_ON` | 20 |
+| `OPERATES_ON` | 21 |
+| `REUSED_IN` | 18 |
 | `HAS_CLAIM` | 15 |
 | `EVIDENCED_BY` | 15 |
-| `REUSED_IN` | 14 |
 | `LIMITS` | 4 |
 | `INCLUDES` | 3 |
+| `USES` | 3 |
+| `AFFECTS` | 3 |
+| `RUNS` | 1 |
+| `ACTIVATES` | 1 |
+| `IMPLEMENTS` | 1 |
+| `EXPOSES` | 1 |
+| `APPLIES_TO` | 1 |
+| `INHERITS_TO` | 1 |
 
 ## Files
 

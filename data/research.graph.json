@@ -51,6 +51,16 @@
       "label": "naming"
     },
     {
+      "id": "track:easy-mcp",
+      "type": "research_track",
+      "label": "Easy MCP AI — live evidence, 2026-11-30"
+    },
+    {
+      "id": "track:woodmart",
+      "type": "research_track",
+      "label": "Inherited project: «Горная Высь» / WoodMart"
+    },
+    {
       "id": "marketplace:ru:Ozon Seller",
       "type": "marketplace",
       "label": "Ozon Seller"
@@ -436,6 +446,11 @@
       "label": "ADR 0006 — Storefront platform: Medusa v2"
     },
     {
+      "id": "adr:0007-name-tovarflow",
+      "type": "adr",
+      "label": "ADR 0007 — Project name: TovarFlow"
+    },
+    {
       "id": "asset:asset.wbchina.ozon-openapi",
       "type": "asset",
       "label": "Ozon Seller API OpenAPI schema"
@@ -504,6 +519,26 @@
       "id": "asset:asset.niche-radar.model",
       "type": "asset",
       "label": "Demand metrics and niche model"
+    },
+    {
+      "id": "asset:asset.mount.sdd",
+      "type": "asset",
+      "label": "Gornaya Vys SDD package"
+    },
+    {
+      "id": "asset:asset.mount.wiki",
+      "type": "asset",
+      "label": "Versioned LLM wiki and KG"
+    },
+    {
+      "id": "asset:asset.mount.backup",
+      "type": "asset",
+      "label": "B1/B4 backup with sha256 manifest"
+    },
+    {
+      "id": "asset:asset.mount.mcp-cli",
+      "type": "asset",
+      "label": "MCP CLI clients"
     }
   ],
   "edges": [
@@ -927,6 +962,30 @@
     },
     {
       "source": "asset.niche-radar.model",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.sdd",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.wiki",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.backup",
+      "relation": "REUSED_IN",
+      "target": "project:q-parser.ru",
+      "confidence": "measured"
+    },
+    {
+      "source": "asset.mount.mcp-cli",
       "relation": "REUSED_IN",
       "target": "project:q-parser.ru",
       "confidence": "measured"
@@ -1541,6 +1600,90 @@
       "source": "track:demand",
       "relation": "CONTAINS",
       "target": "record:demand:Ad Keyword Reports (Bidder Data)",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Easy MCP AI",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WordPress",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WooCommerce",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WoodMart Child",
+      "confidence": "reported"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Rank Math SEO",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:SDD package",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:LLM wiki",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Knowledge graph",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:B1 backup",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:B4 backup",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:MCP CLI tools",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:WoodMart skill",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Catalog mode",
+      "confidence": "reported"
+    },
+    {
+      "source": "track:woodmart",
+      "relation": "CONTAINS",
+      "target": "record:woodmart:Open blockers",
       "confidence": "measured"
     }
   ]

@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 WIKI = ROOT / "wiki"
 
-SOURCES = ["qparser.graph.json", "research.graph.json"]
+SOURCES = ["qparser.graph.json", "research.graph.json", "extra_graph.json"]
 
 
 def load(path: Path) -> dict:

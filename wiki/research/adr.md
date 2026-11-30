@@ -7,7 +7,7 @@ tags:
 sources:
   - (none)
 confidence: "measured"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # Architecture decision records
@@ -20,3 +20,4 @@ updated: "2026-11-27"
 | [ADR 0004 — Atomised knowledge with provenance](../../docs/adr/0004-atomised-knowledge.md) | accepted | 2026-11-22 |
 | [ADR 0005 — Content rights gate before publishing](../../docs/adr/0005-content-rights-gate.md) | accepted | 2026-11-22 |
 | [ADR 0006 — Storefront platform: Medusa v2](../../docs/adr/0006-storefront-platform-medusa.md) | accepted | 2026-11-22 |
+| [ADR 0007 — Project name: TovarFlow](../../docs/adr/0007-name-tovarflow.md) | accepted | 2026-11-27 |

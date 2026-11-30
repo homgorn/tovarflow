@@ -8,7 +8,7 @@ tags:
 sources:
   - docs/roadmap/world-marketplaces.md
 confidence: "measured"
-updated: "2026-11-27"
+updated: "2026-11-30"
 ---
 
 # World marketplaces

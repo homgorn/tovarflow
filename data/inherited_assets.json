@@ -138,5 +138,45 @@
     "reuse": "adopt or sidecar",
     "notes": "B/R/A/G/C/P, priority_v1, niches, hypotheses, read-only MCP.",
     "confidence": "measured"
+  },
+  {
+    "id": "asset.mount.sdd",
+    "name": "Gornaya Vys SDD package",
+    "path": "H:/susa ai 500/mount/docs/sdd",
+    "category": "process",
+    "license": "client project",
+    "reuse": "adapt structure only",
+    "notes": "Constitution, specs, gates G0-G7, backlog and roadmap.",
+    "confidence": "measured"
+  },
+  {
+    "id": "asset.mount.wiki",
+    "name": "Versioned LLM wiki and KG",
+    "path": "H:/susa ai 500/mount/docs/llm-wiki/",
+    "category": "knowledge",
+    "license": "client project",
+    "reuse": "pattern only",
+    "notes": "index.md, ontology.md, triples.jsonl, knowledge.db; do not copy client data.",
+    "confidence": "measured"
+  },
+  {
+    "id": "asset.mount.backup",
+    "name": "B1/B4 backup with sha256 manifest",
+    "path": "H:/susa ai 500/mount/backup/",
+    "category": "ops",
+    "license": "client project",
+    "reuse": "adopt manifest pattern",
+    "notes": "REST content export plus WoodMart settings export; B2/B3 blocked by SSH.",
+    "confidence": "measured"
+  },
+  {
+    "id": "asset.mount.mcp-cli",
+    "name": "MCP CLI clients",
+    "path": "H:/susa ai 500/mount/tools/mcp.mjs + tools/easy-mcp.mjs",
+    "category": "tooling",
+    "license": "client project",
+    "reuse": "pattern only",
+    "notes": "list/call wrappers for MCP Adapter and Easy MCP AI.",
+    "confidence": "measured"
   }
 ]

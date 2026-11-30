@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-11-30T03:05:00Z",
+  "method": "read-only inspection of H:/susa ai 500/mount",
+  "records": [
+    {"name": "SDD package", "path": "H:/susa ai 500/mount/docs/sdd", "reuse": "structure", "confidence": "measured"},
+    {"name": "LLM wiki", "path": "H:/susa ai 500/mount/docs/llm-wiki/index.md", "reuse": "versioned doc index pattern", "confidence": "measured"},
+    {"name": "Knowledge graph", "path": "H:/susa ai 500/mount/docs/llm-wiki/kg/", "reuse": "ontology + triples pattern", "confidence": "measured"},
+    {"name": "B1 backup", "path": "H:/susa ai 500/mount/backup/2026-11-30_0118", "reuse": "manifest with sha256", "confidence": "measured"},
+    {"name": "B4 backup", "path": "H:/susa ai 500/mount/backup/2026-11-30_0140/woodmart", "reuse": "theme settings reference", "confidence": "measured"},
+    {"name": "MCP CLI tools", "path": "H:/susa ai 500/mount/tools/mcp.mjs", "reuse": "list/call pattern", "confidence": "measured"},
+    {"name": "WoodMart skill", "path": "H:/susa ai 500/mount/woodmart-mcp/woodmart-mcp/SKILL.md", "reuse": "block-write safety rules", "confidence": "measured"},
+    {"name": "Catalog mode", "value": true, "reuse": "storefront without checkout", "confidence": "reported"},
+    {"name": "Open blockers", "value": ["SSH/SFTP", "product list", "contacts", "categories", "domain", "legal entity", "photos"], "confidence": "measured"}
+  ],
+  "limits": [
+    "Client project is under development; no production write was performed.",
+    "No credentials or raw client data copied."
+  ]
+}
