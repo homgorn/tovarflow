@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:02:17+00:00",
+  "generated_at": "2026-11-30T09:21:41+00:00",
   "endpoint_evidence": "docs/research/marketplaces/ru/data.json (measured 2026-11-02)",
   "spec_dir": "H:/susa ai 500/wb china/wb-api-specs/ (13 official YAML files)",
   "results": [
@@ -16,7 +16,7 @@
     {
       "check": "price write + read-back",
       "passed": true,
-      "detail": "wrote 789000 minor, read 789000, task=task-213873"
+      "detail": "wrote 789000 minor, read 789000, task=task-777034"
     },
     {
       "check": "idempotent replay",

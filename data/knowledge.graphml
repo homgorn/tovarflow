@@ -461,6 +461,8 @@
     <node id="project:tovarflow"><data key="type">project</data><data key="label">TovarFlow</data></node>
     <node id="storefront:tovarflow"><data key="type">storefront</data><data key="label">AEO storefront prototype (Medusa target)</data></node>
     <node id="spec:003-storefront"><data key="type">spec</data><data key="label">Spec 003 — storefront</data></node>
+    <node id="diagnostic:easy-mcp"><data key="type">diagnostic</data><data key="label">Easy MCP 52 checks: 44 pass, 0 fail</data></node>
+    <node id="queue:action-scheduler"><data key="type">queue</data><data key="label">action_scheduler_run_queue every minute</data></node>
     <edge id="e0" source="page:/howto/api" target="endpoint:GET /api/v1/me"><data key="relation">DOCUMENTS</data></edge>
     <edge id="e1" source="endpoint:GET /api/v1/me" target="concept:me"><data key="relation">OPERATES_ON</data></edge>
     <edge id="e2" source="page:/howto/api" target="endpoint:GET /api/v1/catalog"><data key="relation">DOCUMENTS</data></edge>
@@ -947,29 +949,34 @@
     <edge id="e483" source="track:easy-mcp" target="record:easy-mcp:WooCommerce"><data key="relation">CONTAINS</data></edge>
     <edge id="e484" source="track:easy-mcp" target="record:easy-mcp:WoodMart Child"><data key="relation">CONTAINS</data></edge>
     <edge id="e485" source="track:easy-mcp" target="record:easy-mcp:Rank Math SEO"><data key="relation">CONTAINS</data></edge>
-    <edge id="e486" source="track:woodmart" target="record:woodmart:SDD package"><data key="relation">CONTAINS</data></edge>
-    <edge id="e487" source="track:woodmart" target="record:woodmart:LLM wiki"><data key="relation">CONTAINS</data></edge>
-    <edge id="e488" source="track:woodmart" target="record:woodmart:Knowledge graph"><data key="relation">CONTAINS</data></edge>
-    <edge id="e489" source="track:woodmart" target="record:woodmart:B1 backup"><data key="relation">CONTAINS</data></edge>
-    <edge id="e490" source="track:woodmart" target="record:woodmart:B4 backup"><data key="relation">CONTAINS</data></edge>
-    <edge id="e491" source="track:woodmart" target="record:woodmart:MCP CLI tools"><data key="relation">CONTAINS</data></edge>
-    <edge id="e492" source="track:woodmart" target="record:woodmart:WoodMart skill"><data key="relation">CONTAINS</data></edge>
-    <edge id="e493" source="track:woodmart" target="record:woodmart:Catalog mode"><data key="relation">CONTAINS</data></edge>
-    <edge id="e494" source="track:woodmart" target="record:woodmart:Open blockers"><data key="relation">CONTAINS</data></edge>
-    <edge id="e495" source="site:mount" target="cms:wordpress"><data key="relation">RUNS</data></edge>
-    <edge id="e496" source="site:mount" target="commerce:woocommerce"><data key="relation">USES</data></edge>
-    <edge id="e497" source="site:mount" target="theme:woodmart-child"><data key="relation">USES</data></edge>
-    <edge id="e498" source="site:mount" target="seo:rank-math"><data key="relation">USES</data></edge>
-    <edge id="e499" source="site:mount" target="plugin:easy-mcp-ai"><data key="relation">ACTIVATES</data></edge>
-    <edge id="e500" source="server:wordpress-mcp" target="plugin:easy-mcp-ai"><data key="relation">IMPLEMENTS</data></edge>
-    <edge id="e501" source="server:woodmart-mcp" target="theme:woodmart-child"><data key="relation">OPERATES_ON</data></edge>
-    <edge id="e502" source="plugin:easy-mcp-ai" target="server:wordpress-mcp"><data key="relation">EXPOSES</data></edge>
-    <edge id="e503" source="concept:catalog-mode" target="site:mount"><data key="relation">APPLIES_TO</data></edge>
-    <edge id="e504" source="risk:blog-public" target="site:mount"><data key="relation">AFFECTS</data></edge>
-    <edge id="e505" source="risk:opcache" target="site:mount"><data key="relation">AFFECTS</data></edge>
-    <edge id="e506" source="risk:currency" target="site:mount"><data key="relation">AFFECTS</data></edge>
-    <edge id="e507" source="site:mount" target="project:tovarflow"><data key="relation">INHERITS_TO</data></edge>
-    <edge id="e508" source="storefront:tovarflow" target="project:tovarflow"><data key="relation">CONSUMES</data></edge>
-    <edge id="e509" source="storefront:tovarflow" target="spec:003-storefront"><data key="relation">IMPLEMENTS</data></edge>
+    <edge id="e486" source="track:easy-mcp" target="record:easy-mcp:Easy MCP diagnostics 2026-11-30"><data key="relation">CONTAINS</data></edge>
+    <edge id="e487" source="track:easy-mcp" target="record:easy-mcp:WordPress Site Health 2026-11-30"><data key="relation">CONTAINS</data></edge>
+    <edge id="e488" source="track:easy-mcp" target="record:easy-mcp:Action Scheduler cron 2026-11-30"><data key="relation">CONTAINS</data></edge>
+    <edge id="e489" source="track:woodmart" target="record:woodmart:SDD package"><data key="relation">CONTAINS</data></edge>
+    <edge id="e490" source="track:woodmart" target="record:woodmart:LLM wiki"><data key="relation">CONTAINS</data></edge>
+    <edge id="e491" source="track:woodmart" target="record:woodmart:Knowledge graph"><data key="relation">CONTAINS</data></edge>
+    <edge id="e492" source="track:woodmart" target="record:woodmart:B1 backup"><data key="relation">CONTAINS</data></edge>
+    <edge id="e493" source="track:woodmart" target="record:woodmart:B4 backup"><data key="relation">CONTAINS</data></edge>
+    <edge id="e494" source="track:woodmart" target="record:woodmart:MCP CLI tools"><data key="relation">CONTAINS</data></edge>
+    <edge id="e495" source="track:woodmart" target="record:woodmart:WoodMart skill"><data key="relation">CONTAINS</data></edge>
+    <edge id="e496" source="track:woodmart" target="record:woodmart:Catalog mode"><data key="relation">CONTAINS</data></edge>
+    <edge id="e497" source="track:woodmart" target="record:woodmart:Open blockers"><data key="relation">CONTAINS</data></edge>
+    <edge id="e498" source="site:mount" target="cms:wordpress"><data key="relation">RUNS</data></edge>
+    <edge id="e499" source="site:mount" target="commerce:woocommerce"><data key="relation">USES</data></edge>
+    <edge id="e500" source="site:mount" target="theme:woodmart-child"><data key="relation">USES</data></edge>
+    <edge id="e501" source="site:mount" target="seo:rank-math"><data key="relation">USES</data></edge>
+    <edge id="e502" source="site:mount" target="plugin:easy-mcp-ai"><data key="relation">ACTIVATES</data></edge>
+    <edge id="e503" source="server:wordpress-mcp" target="plugin:easy-mcp-ai"><data key="relation">IMPLEMENTS</data></edge>
+    <edge id="e504" source="server:woodmart-mcp" target="theme:woodmart-child"><data key="relation">OPERATES_ON</data></edge>
+    <edge id="e505" source="plugin:easy-mcp-ai" target="server:wordpress-mcp"><data key="relation">EXPOSES</data></edge>
+    <edge id="e506" source="concept:catalog-mode" target="site:mount"><data key="relation">APPLIES_TO</data></edge>
+    <edge id="e507" source="risk:blog-public" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e508" source="risk:opcache" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e509" source="risk:currency" target="site:mount"><data key="relation">AFFECTS</data></edge>
+    <edge id="e510" source="site:mount" target="project:tovarflow"><data key="relation">INHERITS_TO</data></edge>
+    <edge id="e511" source="storefront:tovarflow" target="project:tovarflow"><data key="relation">CONSUMES</data></edge>
+    <edge id="e512" source="storefront:tovarflow" target="spec:003-storefront"><data key="relation">IMPLEMENTS</data></edge>
+    <edge id="e513" source="plugin:easy-mcp-ai" target="diagnostic:easy-mcp"><data key="relation">HAS_REPORT</data></edge>
+    <edge id="e514" source="site:mount" target="queue:action-scheduler"><data key="relation">RUNS</data></edge>
   </graph>
 </graphml>

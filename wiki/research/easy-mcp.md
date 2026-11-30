@@ -12,17 +12,20 @@ updated: "2026-11-30"
 
 # Easy MCP AI — live evidence, 2026-11-30
 
-**Status:** complete · **Layer:** `global` · **Records:** 5
+**Status:** complete · **Layer:** `global` · **Records:** 8
 
 Narrative: [docs/research/easy-mcp/REPORT.md](../../docs/research/easy-mcp/REPORT.md)
 
 | Name | Role | Confidence | Observed | Docs |
 |---|---|---|---|---|
+| Action Scheduler cron 2026-11-30 | queue | measured | — | — |
 | Easy MCP AI | wordpress-mcp | measured | — | — |
+| Easy MCP diagnostics 2026-11-30 | diagnostics | measured | — | — |
 | Rank Math SEO | seo | measured | — | — |
 | WooCommerce | commerce | measured | — | — |
 | WoodMart Child | theme | reported | — | — |
 | WordPress | cms | measured | — | [docs](https://mount.refertur.net) |
+| WordPress Site Health 2026-11-30 | health | measured | — | — |
 
 ## Method
 

@@ -1633,6 +1633,24 @@
       "confidence": "measured"
     },
     {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Easy MCP diagnostics 2026-11-30",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:WordPress Site Health 2026-11-30",
+      "confidence": "measured"
+    },
+    {
+      "source": "track:easy-mcp",
+      "relation": "CONTAINS",
+      "target": "record:easy-mcp:Action Scheduler cron 2026-11-30",
+      "confidence": "measured"
+    },
+    {
       "source": "track:woodmart",
       "relation": "CONTAINS",
       "target": "record:woodmart:SDD package",

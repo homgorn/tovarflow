@@ -97,6 +97,12 @@ offer id — hex-хэш, а WB ждёт числовой nmID; в эмулято
 
 **MEASURED 10/10.** `tools/storefront.py` рендерит главную, карточку товара, поиск, режим витрины без корзины, `llms.txt`, `robots.txt`, sitemap и `.md`-двойники из канонического каталога. Карточка содержит Answer-First lead с артикулом, брендом, ценой и наличием, таблицу характеристик, таблицу объяснения цены, `<dl>` и JSON-LD `Product`. `tools/check_storefront.py` — **10/10**, `aeo_lint --html data/storefront_sample.html` — PASS. Прототип не публикует товары без rights-проверки и не имитирует оформление заказа. Граф дополнен сущностями витрины и spec 003.
 
+## 2026-11-30 — MCP-каналы снова доступны (read-only)
+
+**MEASURED 10/10.** MCP-каналы `wordpress` (249 инструментов) и `woodmart` снова подключены. Читающие вызовы: `wp_get_easy_mcp_diagnostics` — 52 проверки, 44 PASS, 2 WARN, 0 FAIL; `wp_get_site_health` — 17 good / 5 recommended / 0 critical; `wp_list_cron_events` — `action_scheduler_run_queue` каждую минуту. Значит Action Scheduler жив и outbox-план для WooCommerce не требует собственного cron. WRITE-abilities не вызывались: ждём application password и явного разрешения на тест. Число инструментов зафиксировано как 147 → 249 с датой.
+
+Источник: `docs/research/easy-mcp/LIVE_DIAGNOSTICS.md`.
+
 ## Что не проверено
 
 - Реальный аккаунт Ozon: нет продавцовского кабинета, все тесты на эмуляторе (INFERRED 6/10).

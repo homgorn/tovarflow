@@ -4,7 +4,7 @@
 through read-only abilities. Suitability judgement **INFERRED 7/10** (no live write performed).
 
 Прямой ответ: MCP действительно предоставляет `woocommerce/product-create`, `product-update` и `products-query`, но
-создание и обновление помечены `idempotent: false`. Therefore MCP is suitable for AI-assisted,
+создание и обновление помечены `idempotent: false`. После переподключения число инструментов `wordpress.*` выросло со 147 до 249 (оба значения зафиксированы 2026-11-30). MCP пригоден для AI-assisted,
 operator-approved, low-volume writes; it is **not** a bulk sync bus. Bulk still needs REST `wc/v3`
 with an outbox. Our layer must do SKU preflight and keep its own idempotency key.
 

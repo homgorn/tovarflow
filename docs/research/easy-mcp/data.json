@@ -44,6 +44,35 @@
       "google_token": false,
       "search_console": false,
       "confidence": "measured"
+    },
+    {
+      "name": "Easy MCP diagnostics 2026-11-30",
+      "role": "diagnostics",
+      "checks": 52,
+      "pass": 44,
+      "warn": 2,
+      "fail": 0,
+      "unknown": 6,
+      "deferred": 5,
+      "auth_header_rewrite": true,
+      "object_cache": false,
+      "confidence": "measured"
+    },
+    {
+      "name": "WordPress Site Health 2026-11-30",
+      "role": "health",
+      "good": 17,
+      "recommended": 5,
+      "critical": 0,
+      "notes": "inactive plugins/themes, outdated SQL server, 1 plugin and 2 themes awaiting updates",
+      "confidence": "measured"
+    },
+    {
+      "name": "Action Scheduler cron 2026-11-30",
+      "role": "queue",
+      "hook": "action_scheduler_run_queue",
+      "schedule": "every_minute",
+      "confidence": "measured"
     }
   ],
   "risks": [

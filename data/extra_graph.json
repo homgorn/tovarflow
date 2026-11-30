@@ -14,7 +14,9 @@
     {"id": "risk:currency", "type": "risk", "label": "site USD vs ledger RUB"},
     {"id": "project:tovarflow", "type": "project", "label": "TovarFlow"},
     {"id": "storefront:tovarflow", "type": "storefront", "label": "AEO storefront prototype (Medusa target)"},
-    {"id": "spec:003-storefront", "type": "spec", "label": "Spec 003 — storefront"}
+    {"id": "spec:003-storefront", "type": "spec", "label": "Spec 003 — storefront"},
+    {"id": "diagnostic:easy-mcp", "type": "diagnostic", "label": "Easy MCP 52 checks: 44 pass, 0 fail"},
+    {"id": "queue:action-scheduler", "type": "queue", "label": "action_scheduler_run_queue every minute"}
   ],
   "edges": [
     {"source": "site:mount", "relation": "RUNS", "target": "cms:wordpress", "confidence": "measured"},
@@ -31,6 +33,8 @@
     {"source": "risk:currency", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
     {"source": "site:mount", "relation": "INHERITS_TO", "target": "project:tovarflow", "confidence": "inferred"},
     {"source": "storefront:tovarflow", "relation": "CONSUMES", "target": "project:tovarflow", "confidence": "measured"},
-    {"source": "storefront:tovarflow", "relation": "IMPLEMENTS", "target": "spec:003-storefront", "confidence": "measured"}
+    {"source": "storefront:tovarflow", "relation": "IMPLEMENTS", "target": "spec:003-storefront", "confidence": "measured"},
+    {"source": "plugin:easy-mcp-ai", "relation": "HAS_REPORT", "target": "diagnostic:easy-mcp", "confidence": "measured"},
+    {"source": "site:mount", "relation": "RUNS", "target": "queue:action-scheduler", "confidence": "measured"}
   ]
 }
