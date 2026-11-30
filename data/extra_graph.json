@@ -12,7 +12,9 @@
     {"id": "risk:blog-public", "type": "risk", "label": "blog_public=0 may block search engines"},
     {"id": "risk:opcache", "type": "risk", "label": "opcode cache 501/501MB full"},
     {"id": "risk:currency", "type": "risk", "label": "site USD vs ledger RUB"},
-    {"id": "project:tovarflow", "type": "project", "label": "TovarFlow"}
+    {"id": "project:tovarflow", "type": "project", "label": "TovarFlow"},
+    {"id": "storefront:tovarflow", "type": "storefront", "label": "AEO storefront prototype (Medusa target)"},
+    {"id": "spec:003-storefront", "type": "spec", "label": "Spec 003 — storefront"}
   ],
   "edges": [
     {"source": "site:mount", "relation": "RUNS", "target": "cms:wordpress", "confidence": "measured"},
@@ -27,6 +29,8 @@
     {"source": "risk:blog-public", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
     {"source": "risk:opcache", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
     {"source": "risk:currency", "relation": "AFFECTS", "target": "site:mount", "confidence": "measured"},
-    {"source": "site:mount", "relation": "INHERITS_TO", "target": "project:tovarflow", "confidence": "inferred"}
+    {"source": "site:mount", "relation": "INHERITS_TO", "target": "project:tovarflow", "confidence": "inferred"},
+    {"source": "storefront:tovarflow", "relation": "CONSUMES", "target": "project:tovarflow", "confidence": "measured"},
+    {"source": "storefront:tovarflow", "relation": "IMPLEMENTS", "target": "spec:003-storefront", "confidence": "measured"}
   ]
 }

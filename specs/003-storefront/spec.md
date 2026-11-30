@@ -3,6 +3,11 @@
 **Status:** draft, platform decided: Medusa v2 · **Date:** 2026-11-22 · **Depends on:** specs 001–002,
 ADR-0006.
 
+**Storefront prototype:** `tools/storefront.py` renders home, product, search, cart-mode stub,
+`llms.txt`, `robots.txt`, sitemap and `.md` twins from the canonical catalogue.
+`tools/check_storefront.py` runs 10 checks; `aeo_lint` passes on a saved product page. This is the
+contract test bed for the Medusa v2 + Next.js production storefront.
+
 ## 1. Why
 
 The storefront is the first owned sales channel. It must prove the catalogue, the price and the

@@ -60,6 +60,8 @@ python tools/executor.py --connector ozon   # execute approvals through the Ozon
 python tools/contract_wildberries.py         # WB L2 contract tests (8 checks)
 python tools/executor.py --connector wildberries
 python tools/wp_payload.py --domain npopt.ru --limit 3  # draft payloads for WooCommerce MCP
+python tools/storefront.py --port 8896              # AEO storefront prototype
+python tools/check_storefront.py --port 8896        # 10 storefront checks
 ```
 
 Requirements: Python 3.12, `requests`, `beautifulsoup4`, `markdownify`.

@@ -2608,6 +2608,16 @@
       "id": "project:tovarflow",
       "type": "project",
       "label": "TovarFlow"
+    },
+    {
+      "id": "storefront:tovarflow",
+      "type": "storefront",
+      "label": "AEO storefront prototype (Medusa target)"
+    },
+    {
+      "id": "spec:003-storefront",
+      "type": "spec",
+      "label": "Spec 003 — storefront"
     }
   ],
   "edges": [
@@ -5883,6 +5893,18 @@
       "relation": "INHERITS_TO",
       "target": "project:tovarflow",
       "confidence": "inferred"
+    },
+    {
+      "source": "storefront:tovarflow",
+      "relation": "CONSUMES",
+      "target": "project:tovarflow",
+      "confidence": "measured"
+    },
+    {
+      "source": "storefront:tovarflow",
+      "relation": "IMPLEMENTS",
+      "target": "spec:003-storefront",
+      "confidence": "measured"
     }
   ]
 }

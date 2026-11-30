@@ -459,6 +459,8 @@
     <node id="risk:opcache"><data key="type">risk</data><data key="label">opcode cache 501/501MB full</data></node>
     <node id="risk:currency"><data key="type">risk</data><data key="label">site USD vs ledger RUB</data></node>
     <node id="project:tovarflow"><data key="type">project</data><data key="label">TovarFlow</data></node>
+    <node id="storefront:tovarflow"><data key="type">storefront</data><data key="label">AEO storefront prototype (Medusa target)</data></node>
+    <node id="spec:003-storefront"><data key="type">spec</data><data key="label">Spec 003 — storefront</data></node>
     <edge id="e0" source="page:/howto/api" target="endpoint:GET /api/v1/me"><data key="relation">DOCUMENTS</data></edge>
     <edge id="e1" source="endpoint:GET /api/v1/me" target="concept:me"><data key="relation">OPERATES_ON</data></edge>
     <edge id="e2" source="page:/howto/api" target="endpoint:GET /api/v1/catalog"><data key="relation">DOCUMENTS</data></edge>
@@ -967,5 +969,7 @@
     <edge id="e505" source="risk:opcache" target="site:mount"><data key="relation">AFFECTS</data></edge>
     <edge id="e506" source="risk:currency" target="site:mount"><data key="relation">AFFECTS</data></edge>
     <edge id="e507" source="site:mount" target="project:tovarflow"><data key="relation">INHERITS_TO</data></edge>
+    <edge id="e508" source="storefront:tovarflow" target="project:tovarflow"><data key="relation">CONSUMES</data></edge>
+    <edge id="e509" source="storefront:tovarflow" target="spec:003-storefront"><data key="relation">IMPLEMENTS</data></edge>
   </graph>
 </graphml>

@@ -93,6 +93,10 @@ offer id — hex-хэш, а WB ждёт числовой nmID; в эмулято
 
 Обновлены: research tracks `easy-mcp` и `woodmart`, `data/inherited_assets.json` (+4), `data/extra_graph.json`, вики (107 страниц), граф **455 узлов / 508 рёбер**. Источники: `docs/research/easy-mcp/REPORT.md`, `docs/research/woodmart/REPORT.md`.
 
+## 2026-11-30 — Vitrina prototype
+
+**MEASURED 10/10.** `tools/storefront.py` рендерит главную, карточку товара, поиск, режим витрины без корзины, `llms.txt`, `robots.txt`, sitemap и `.md`-двойники из канонического каталога. Карточка содержит Answer-First lead с артикулом, брендом, ценой и наличием, таблицу характеристик, таблицу объяснения цены, `<dl>` и JSON-LD `Product`. `tools/check_storefront.py` — **10/10**, `aeo_lint --html data/storefront_sample.html` — PASS. Прототип не публикует товары без rights-проверки и не имитирует оформление заказа. Граф дополнен сущностями витрины и spec 003.
+
 ## Что не проверено
 
 - Реальный аккаунт Ozon: нет продавцовского кабинета, все тесты на эмуляторе (INFERRED 6/10).

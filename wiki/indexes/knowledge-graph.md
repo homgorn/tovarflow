@@ -11,7 +11,7 @@ updated: "2026-11-30"
 
 # Knowledge graph
 
-**Nodes:** 455 · **Edges:** 508 · Generated: 2026-11-30
+**Nodes:** 457 · **Edges:** 510 · Generated: 2026-11-30
 
 Merged from the Q-Parser corpus graph and the research graph. JSON and GraphML are in `data/`.
 
@@ -42,6 +42,8 @@ Merged from the Q-Parser corpus graph and the research graph. JSON and GraphML a
 | `theme` | 1 |
 | `seo` | 1 |
 | `project` | 1 |
+| `storefront` | 1 |
+| `spec` | 1 |
 
 ## Edge types
 
@@ -60,12 +62,13 @@ Merged from the Q-Parser corpus graph and the research graph. JSON and GraphML a
 | `INCLUDES` | 3 |
 | `USES` | 3 |
 | `AFFECTS` | 3 |
+| `IMPLEMENTS` | 2 |
 | `RUNS` | 1 |
 | `ACTIVATES` | 1 |
-| `IMPLEMENTS` | 1 |
 | `EXPOSES` | 1 |
 | `APPLIES_TO` | 1 |
 | `INHERITS_TO` | 1 |
+| `CONSUMES` | 1 |
 
 ## Files
 
