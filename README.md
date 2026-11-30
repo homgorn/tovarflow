@@ -59,6 +59,7 @@ python tools/contract_ozon.py               # Ozon L2 contract tests (8 checks)
 python tools/executor.py --connector ozon   # execute approvals through the Ozon adapter
 python tools/contract_wildberries.py         # WB L2 contract tests (8 checks)
 python tools/executor.py --connector wildberries
+python tools/wp_payload.py --domain npopt.ru --limit 3  # draft payloads for WooCommerce MCP
 ```
 
 Requirements: Python 3.12, `requests`, `beautifulsoup4`, `markdownify`.

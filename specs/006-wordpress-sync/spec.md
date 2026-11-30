@@ -14,6 +14,13 @@ AI-assisted administration, **not** for system-to-system bulk sync.
 Confidence: 8/10. The Multisite cache issue (core ticket #14992) and the batch RCE
 (CVE-2026-63030) are the two hard constraints.
 
+**Live MCP evidence (2026-11-30, MEASURED):** the WoodMart/WordPress MCP exposes
+`woocommerce/product-create`, `product-update` and `products-query`. Create/update are marked
+`idempotent: false`; query is idempotent. Therefore MCP is for operator-approved single-product
+operations, not bulk sync. Bulk remains REST `wc/v3` + outbox. Every MCP write must be preceded
+by a SKU preflight and must default to `status: draft`. Details:
+`docs/research/wordpress/MCP_ABILITIES.md`.
+
 ## 2. User scenarios
 
 ### US1 — Publish a product to one site (P0)

@@ -1,0 +1,90 @@
+{
+  "domain": "npopt.ru",
+  "count": 3,
+  "errors": [],
+  "live_write_performed": false,
+  "note": "Ability meta says create/update are not idempotent. Always run the SKU preflight first and require operator approval before publish.",
+  "payloads": [
+    {
+      "sku": "Шар из фольги Санта с подарком",
+      "preflight_ability": "woocommerce/products-query",
+      "preflight_parameters": {
+        "sku": "Шар из фольги Санта с подарком",
+        "per_page": 5
+      },
+      "ability": "woocommerce/product-create",
+      "parameters": {
+        "product_type_alias": "physical",
+        "name": "Шар из фольги Санта с подарком",
+        "sku": "Шар из фольги Санта с подарком",
+        "regular_price": "1223.43",
+        "description": "",
+        "short_description": "",
+        "status": "draft",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "outofstock"
+      },
+      "source_url": "https://npopt.ru/shar-iz-folgi-santa-s-podarkom",
+      "evidence": {
+        "generated_at": "2026-11-30T02:52:36+00:00",
+        "price_source": "price_decision / margin.v1",
+        "confidence": "measured"
+      }
+    },
+    {
+      "sku": "Новогодний Подарок Merry Christmas, 24 окошка с подарками",
+      "preflight_ability": "woocommerce/products-query",
+      "preflight_parameters": {
+        "sku": "Новогодний Подарок Merry Christmas, 24 окошка с подарками",
+        "per_page": 5
+      },
+      "ability": "woocommerce/product-create",
+      "parameters": {
+        "product_type_alias": "physical",
+        "name": "Новогодний Подарок Merry Christmas, 24 окошка с подарками",
+        "sku": "Новогодний Подарок Merry Christmas, 24 окошка с подарками",
+        "regular_price": "2724.40",
+        "description": "<p>\r\nПодарите вашему ребенку незабываемые моменты радости с адвент-календарем на Новый Год! В нем мы собрали милые фигурки, Новогодних снеговичков, брелоки, сквиш лапку, резиночку новогоднюю, фигурки-неваляшки новогодние, мини елочку, вокруг которой фигурки будут отлично смотреться. Открывая каждое окошко, ребенок будет удивляться и радоваться каждому подарку. Внимание! Фигурки могут незначительно отличаться по цветам видам, но вид коллекции тот же.&nbsp;</p>",
+        "short_description": "",
+        "status": "draft",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "outofstock"
+      },
+      "source_url": "https://npopt.ru/novogodniy-podarok-merry-christmas-24-okoshka-s-podarkami",
+      "evidence": {
+        "generated_at": "2026-11-30T02:52:36+00:00",
+        "price_source": "price_decision / margin.v1",
+        "confidence": "measured"
+      }
+    },
+    {
+      "sku": "Новогодний Подарок Большой, 24 окошка с подарками",
+      "preflight_ability": "woocommerce/products-query",
+      "preflight_parameters": {
+        "sku": "Новогодний Подарок Большой, 24 окошка с подарками",
+        "per_page": 5
+      },
+      "ability": "woocommerce/product-create",
+      "parameters": {
+        "product_type_alias": "physical",
+        "name": "Новогодний Подарок Большой, 24 окошка с подарками",
+        "sku": "Новогодний Подарок Большой, 24 окошка с подарками",
+        "regular_price": "3171.35",
+        "description": "<div>\r\nПодарите вашему ребенку незабываемые моменты радости с адвент-календарем на Новый год! Теперь ваши близкие смогут каждый день открывать окошко и находить волшебные сюрпризы. Это отличный способ развивать фантазию у детей, а также подарить им порцию позитива и волшебства каждый день!&nbsp;</div>\r\n<div>\r\n&nbsp;</div>\r\n<div>\r\nНабор можно подарить и в Новый год, чтоб занять ребенка надолго, открывать окошки по порядку и получить разом все 24 подарка.</div>",
+        "short_description": "",
+        "status": "draft",
+        "manage_stock": true,
+        "stock_quantity": 0,
+        "stock_status": "outofstock"
+      },
+      "source_url": "https://npopt.ru/novogodniy-podarok-bolshoy-24-okoshka-s-podarkami",
+      "evidence": {
+        "generated_at": "2026-11-30T02:52:36+00:00",
+        "price_source": "price_decision / margin.v1",
+        "confidence": "measured"
+      }
+    }
+  ]
+}

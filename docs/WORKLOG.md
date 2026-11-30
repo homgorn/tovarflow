@@ -73,6 +73,18 @@ offer id — hex-хэш, а WB ждёт числовой nmID; в эмулято
 
 Источник: `data/wildberries_contract_report.json`, `docs/research/marketplaces/ru/data.json`.
 
+## 2026-11-30 — WordPress MCP discovery
+
+**MEASURED 10/10** — через живой MCP обнаружены ability `woocommerce/products-query`,
+`product-create`, `product-update`; у create/update в мета `idempotent: false`, у query — `true`.
+Сайт `https://mount.refertur.net` (WordPress 7.1.5, ru-RU, валюта WooCommerce USD) прочитан
+только read-only запросами; никаких записей в живой сайт не делалось. Подготовлен
+`tools/wp_payload.py`: 3 валидных draft-payload из каталога npopt.ru, 0 ошибок. Выявлены проблемы
+качества: SKU равен названию товара, описания пустые. Решение уточнено: MCP — для точечных
+операций с одобрением, массовая загрузка — REST + outbox.
+
+Источник: `docs/research/wordpress/MCP_ABILITIES.md`, `data/wp_payloads.json`.
+
 ## Что не проверено
 
 - Реальный аккаунт Ozon: нет продавцовского кабинета, все тесты на эмуляторе (INFERRED 6/10).
