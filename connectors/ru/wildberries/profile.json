@@ -1,0 +1,59 @@
+{
+  "id": "ru.wildberries",
+  "layer": "ru",
+  "role": "sales",
+  "display_name": "Wildberries Seller",
+  "auth": {
+    "type": "jwt_per_scope",
+    "headers": ["Authorization: Bearer <token>"],
+    "token_source": "Seller Cabinet → Settings → API (12 token scopes)",
+    "scopes": ["marketplace", "content", "statistics", "advert", "discounts", "supplies",
+               "finance", "communications", "documents", "returns"],
+    "secret_refs": ["WB_TOKEN_MARKETPLACE", "WB_TOKEN_CONTENT", "WB_TOKEN_STATISTICS"],
+    "expiry": "long_lived_refresh_via_ui"
+  },
+  "api": {
+    "style": "rest",
+    "base_url": "https://marketplace-api.wildberries.ru",
+    "price_base_url": "https://discounts-prices-api.wildberries.ru",
+    "spec_dir": "H:/susa ai 500/wb china/wb-api-specs/",
+    "operations": 290
+  },
+  "capabilities": {
+    "product_import": "api",
+    "price_write": true,
+    "stock_write": true,
+    "order_read": true,
+    "returns": true,
+    "chat": true,
+    "ads": true
+  },
+  "endpoints": {
+    "price_write": "/api/v2/upload/task",
+    "stock_write": "/api/v3/stocks/{warehouseId}",
+    "warehouses": "/api/v3/warehouses",
+    "orders_new": "/api/v3/orders/new",
+    "claims": "/api/v1/claims",
+    "test_price_read": "/api/v2/prices/{nmId}"
+  },
+  "limits": {
+    "stats_api": "1_req_min_hard",
+    "marketplace_api": "~200_req_min_unofficial",
+    "consecutive_429": "3 → account pause"
+  },
+  "requirements": {
+    "entity": "RU/EAEU",
+    "moderation": true,
+    "sandbox": false,
+    "certification": true,
+    "quarantine": "price below one third of reference → warning"
+  },
+  "content": {"language": "ru", "currency": "RUB"},
+  "maturity": "research",
+  "evidence": {
+    "source": "docs/research/marketplaces/ru/data.json",
+    "observed_at": "2026-11-02",
+    "confidence": "measured"
+  },
+  "notes": "test_price_read is an emulator-only endpoint; production verification must use an official read path after certification. nmID is numeric; the hash-to-number mapping in the adapter is emulator-only and must be replaced by an explicit listing external_id in production."
+}

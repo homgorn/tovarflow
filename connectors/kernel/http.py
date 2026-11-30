@@ -46,6 +46,7 @@ class HttpAdapter:
         self.limiter = limiter or RateLimiter()
         self.timeout = timeout
         self.retries = retries
+        self.consecutive_429 = 0
         self.session = requests.Session()
         RAW_DIR.mkdir(parents=True, exist_ok=True)
         IDEM_DB.parent.mkdir(parents=True, exist_ok=True)
@@ -103,12 +104,16 @@ class HttpAdapter:
                 continue
             self._capture(method, path, resp.text)
             if resp.status_code == 429:
+                self.consecutive_429 += 1
+                if self.consecutive_429 >= 3:
+                    raise RateLimitError(f"account paused after 3 consecutive 429 on {path}")
                 retry_after = resp.headers.get("Retry-After")
                 delay = float(retry_after) if retry_after and retry_after.isdigit() else min(
                     20, 2 ** attempt + random.random())
                 last = RateLimitError(f"HTTP 429 on {path}")
                 time.sleep(delay)
                 continue
+            self.consecutive_429 = 0
             if 500 <= resp.status_code < 600:
                 last = TransientError(f"HTTP {resp.status_code} on {path}")
                 time.sleep(min(20, 2 ** attempt + random.random()))

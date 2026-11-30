@@ -57,6 +57,8 @@ python tools/test_admin.py --port 8878      # smoke: mapping + approval idempote
 python tools/executor.py                    # execute approved proposals, verify by read-back
 python tools/contract_ozon.py               # Ozon L2 contract tests (8 checks)
 python tools/executor.py --connector ozon   # execute approvals through the Ozon adapter
+python tools/contract_wildberries.py         # WB L2 contract tests (8 checks)
+python tools/executor.py --connector wildberries
 ```
 
 Requirements: Python 3.12, `requests`, `beautifulsoup4`, `markdownify`.

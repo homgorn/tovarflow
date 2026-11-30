@@ -46,7 +46,7 @@ def now() -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--connector", choices=["local", "ozon"], default="local",
+    parser.add_argument("--connector", choices=["local", "ozon", "wildberries"], default="local",
                         help="local emulator (default) or the Ozon Seller adapter")
     args = parser.parse_args()
 
@@ -55,6 +55,10 @@ def main() -> int:
         sys.path.insert(0, str(ROOT))
         from connectors.ru.ozon.adapter import OzonAdapter
         adapter = OzonAdapter()
+    elif args.connector == "wildberries":
+        sys.path.insert(0, str(ROOT))
+        from connectors.ru.wildberries.adapter import WildberriesAdapter
+        adapter = WildberriesAdapter()
 
     conn = sqlite3.connect(DB)
     conn.executescript(SCHEMA)

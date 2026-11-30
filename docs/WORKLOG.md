@@ -59,6 +59,20 @@ HTTP с rate limiter, idempotency и raw capture) и `connectors/ru/ozon` (пр�
 
 Источник: `data/ozon_contract_report.json`, `H:/susa ai 500/wb china/ozon-seller-api-openapi.json`.
 
+## 2026-11-30 — Wildberries L2
+
+**MEASURED 10/10 на эмуляторе, INFERRED 6/10 на живом кабинете.** Создан профиль
+`ru.wildberries` с 12 scope-токенами и лимитом Stats 1 запрос/мин; адаптер проверяет token scope
+до HTTP (`EntitlementError`), предупреждает о карантине при цене ниже 1/3 от референсной, пишет
+цену через `/api/v2/upload/task` и читает её назад. Контрактный тест `tools/contract_wildberries.py`
+— **8/8**. В executor добавлен `--connector wildberries`: одно одобренное предложение применено и
+верифицировано, 5 уже исполненных пропущены. Найдена и честно зафиксирована проблема: канонический
+offer id — hex-хэш, а WB ждёт числовой nmID; в эмуляторе используется детерминированное
+преобразование, в продакшене нужен явный `external_id` листинга. Инцидент от первой неудачной
+попытки оставлен в журнале.
+
+Источник: `data/wildberries_contract_report.json`, `docs/research/marketplaces/ru/data.json`.
+
 ## Что не проверено
 
 - Реальный аккаунт Ozon: нет продавцовского кабинета, все тесты на эмуляторе (INFERRED 6/10).

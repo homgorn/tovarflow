@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-11-30T00:32:21+00:00",
+  "endpoint_evidence": "docs/research/marketplaces/ru/data.json (measured 2026-11-02)",
+  "spec_dir": "H:/susa ai 500/wb china/wb-api-specs/ (13 official YAML files)",
+  "results": [
+    {
+      "check": "profile",
+      "passed": true,
+      "detail": "{\"id\": \"ru.wildberries\", \"layer\": \"ru\", \"role\": \"sales\", \"capabilities\": {\"product_import\": \"api\", \"price_write\": true, \"stock_write\": true, \"order_read\": true, \"returns\": true, \"chat\": true, \"ads\": true}, \"maturity\": \"research\"}"
+    },
+    {
+      "check": "health",
+      "passed": true,
+      "detail": "GET /api/v3/warehouses"
+    },
+    {
+      "check": "price write + read-back",
+      "passed": true,
+      "detail": "wrote 789000 minor, read 789000, task=task-167914"
+    },
+    {
+      "check": "idempotent replay",
+      "passed": true,
+      "detail": "price unchanged 7890.0, requests 0 -> 0"
+    },
+    {
+      "check": "quarantine warning",
+      "passed": true,
+      "detail": "quarantine: price is below one third of the reference price; WB may place the card in quarantine"
+    },
+    {
+      "check": "missing token blocks HTTP",
+      "passed": true,
+      "detail": "EntitlementError before HTTP, requests 0 -> 0"
+    },
+    {
+      "check": "stock write",
+      "passed": true,
+      "detail": "{\"updated\": true}"
+    },
+    {
+      "check": "auth error",
+      "passed": true,
+      "detail": "401 mapped to AuthError"
+    }
+  ],
+  "passed": 8,
+  "total": 8,
+  "confidence": "measured on emulator, not on live seller account"
+}
