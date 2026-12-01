@@ -23,17 +23,28 @@ DB = ROOT / "data" / "catalog.sqlite"
 SITE = "https://tovarflow.ru"
 
 STYLE = """
-:root{color-scheme:light;--bg:#f6f7f9;--card:#fff;--ink:#141922;--muted:#586173;--line:#dfe3ea;--accent:#1d5fd8;--ok:#147a4b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding:22px 16px 64px}h1{font-size:28px;line-height:1.2;margin:0 0 14px}
-h2{font-size:20px;margin:30px 0 10px}.lead{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 18px;font-size:17px}
+:root{color-scheme:light;--bg:#f7f5f1;--card:#fffdf9;--ink:#16202b;--muted:#66707d;--line:#e4dfd5;--accent:#b06b2d;--accent2:#123247;--ok:#2d6a4f}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px 64px}
+header.site{border-bottom:1px solid var(--line);background:linear-gradient(100deg,#123247,#1c4a63);padding:14px 0;margin-bottom:26px}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-weight:800;letter-spacing:-.03em;font-size:19px;color:#fff}.brand small{display:block;font-weight:500;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#a9c4d4}
+header.site nav a{color:#d7e7f0;text-decoration:none;margin-left:16px;font-size:14px}
+h1{font-size:32px;line-height:1.18;margin:0 0 14px;letter-spacing:-.035em;color:var(--accent2)}
+h2{font-size:21px;margin:32px 0 12px;letter-spacing:-.02em}
+.lead{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:12px;padding:18px 20px;font-size:17px;box-shadow:0 3px 14px rgba(18,50,71,.05)}
+.hero{background:linear-gradient(120deg,#fffdf9,#fdf5e9);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:26px}
+.flow{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.flow span{background:#eef3f6;color:var(--accent2);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
 table{width:100%;border-collapse:collapse;background:var(--card);font-size:14px}th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}th{background:#eef2f8}
 dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
 dt{font-weight:650}dd{margin:0;color:var(--muted)}a{color:var(--accent)}nav a{margin-right:14px}
+p,dd,dt,td,th,li{overflow-wrap:anywhere}table{table-layout:fixed}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.price{font-weight:700;color:var(--ok)}
 .muted{color:var(--muted)}code{background:#eef2f8;padding:1px 5px;border-radius:4px}
-@media(max-width:600px){h1{font-size:23px}dl{grid-template-columns:1fr}}
+@media(max-width:600px){h1{font-size:23px}dl{grid-template-columns:1fr}
+.wrap{padding:0 12px}header.site .wrap{gap:8px}header.site nav a{margin-left:8px;font-size:13px}
+.brand small{font-size:10px}.hero{padding:18px}}
 """
 
 
@@ -51,9 +62,12 @@ def page(title: str, body: str, jsonld: str | None = None) -> str:
             f"<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">"
             f"<title>{escape(title)}</title><meta name=\"description\" content=\"{escape(title)}\">"
             f"<link rel=\"canonical\" href=\"{SITE}/\"><style>{STYLE}</style>{ld}</head><body>"
-            f"<div class=\"wrap\"><nav><a href=\"/\">Главная</a><a href=\"/search\">Поиск</a>"
-            f"<a href=\"/cart\">Витрина</a><a href=\"/llms.txt\">llms.txt</a>"
-            f"<a href=\"https://github.com/homgorn/tovarflow\">GitHub</a></nav>{body}"
+            "<header class=\"site\"><div class=\"wrap\">"
+            "<div class=\"brand\">TovarFlow<small>каталог → витрина → каналы</small></div>"
+            "<nav><a href=\"/\">Главная</a><a href=\"/search\">Поиск</a>"
+            "<a href=\"/cart\">Витрина</a><a href=\"/llms.txt\">llms.txt</a>"
+            "<a href=\"https://github.com/homgorn/tovarflow\">GitHub</a></nav></div></header>"
+            f"<div class=\"wrap\">{body}"
             f"<footer class=\"muted\" style=\"margin-top:36px\">Прототип витрины TovarFlow · "
             "данные из канонического каталога · публикация требует rights-проверки</footer>"
             "</div></body></html>")
@@ -97,10 +111,13 @@ def home() -> str:
         f"<div class=\"price\">{money(p['price'])}</div></div>" for p in items
     )
     body = (
-        "<h1>TovarFlow — витрина канонического каталога</h1>"
+        "<section class=\"hero\"><h1>TovarFlow — витрина канонического каталога</h1>"
         f"<p class=\"lead\">Витрина показывает {len(items)} товаров из {len(cats)} категорий. "
         "Каждая цена объясняется маржинальным ledger, а карточка содержит артикул, бренд, "
-        "наличие иstructured-данные в исходном HTML. Данные получены из живого парсинга npopt.ru.</p>"
+        "наличие и структурированные данные в исходном HTML. Данные получены из живого парсинга "
+        "npopt.ru.</p>"
+        "<div class=\"flow\"><span>Инжест Q-Parser</span><span>Канонический каталог</span>"
+        "<span>Маржинальный ledger</span><span>Ozon / WB / WordPress</span></div></section>"
         "<h2>Категории</h2><table><thead><tr><th>Категория</th><th>Товаров</th></tr></thead><tbody>"
         + cat_rows + "</tbody></table><h2>Товары</h2><div class=\"grid\">" + cards + "</div>"
     )

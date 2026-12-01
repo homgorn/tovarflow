@@ -1,0 +1,63 @@
+{
+  "base": "http://127.0.0.1:8901",
+  "checks": [
+    {
+      "name": "h1 visible",
+      "passed": true,
+      "detail": "TovarFlow — витрина канонического каталога"
+    },
+    {
+      "name": "lead above fold",
+      "passed": true,
+      "detail": "y=248.734375"
+    },
+    {
+      "name": "product link",
+      "passed": true,
+      "detail": "/product/2c2ea1980c911b4f4eb4a892"
+    },
+    {
+      "name": "mobile no overflow",
+      "passed": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "product lead",
+      "passed": true,
+      "detail": "Адвент календарь новогодний \"Создай украшение\". 2 браслета и шармы, 24 окошка с подарками. 9046674 ("
+    },
+    {
+      "name": "spec table",
+      "passed": true,
+      "detail": "tables=2"
+    },
+    {
+      "name": "dl facts",
+      "passed": true,
+      "detail": "dl=1"
+    },
+    {
+      "name": "json-ld Product",
+      "passed": true,
+      "detail": "{\"@context\": \"https://schema.org\", \"@type\": \"Product\", \"name\": \"Адвент календарь"
+    },
+    {
+      "name": "product mobile no overflow",
+      "passed": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "no console errors",
+      "passed": true,
+      "detail": "none"
+    }
+  ],
+  "screenshots": [
+    "storefront-home-desktop.png",
+    "storefront-home-mobile.png",
+    "storefront-product-desktop.png",
+    "storefront-product-mobile.png"
+  ],
+  "passed": 10,
+  "total": 10
+}

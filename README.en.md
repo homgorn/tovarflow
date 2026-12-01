@@ -63,6 +63,7 @@ python tools/executor.py --connector wildberries
 python tools/wp_payload.py --domain npopt.ru --limit 3  # draft payloads for WooCommerce MCP
 python tools/storefront.py --port 8896              # AEO storefront prototype
 python tools/check_storefront.py --port 8896        # 10 storefront checks
+python tools/visual_qa.py --port 8896               # Playwright desktop/mobile screenshots + QA
 ```
 
 Requirements: Python 3.12, `requests`, `beautifulsoup4`, `markdownify`.
